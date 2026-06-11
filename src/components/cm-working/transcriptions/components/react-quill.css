@@ -1,0 +1,22 @@
+.quill {
+    height: 100%;
+}
+
+.ql-container {
+    min-height: 10em;
+    border-bottom-left-radius: 0.25em;
+    border-bottom-right-radius: 0.25em;
+    background: white;
+    height: calc(100% - 42px);
+    overflow-y: auto;
+}
+
+.ql-toolbar {
+    background: #eaecec;
+    border-top-left-radius: 0.25em;
+    border-top-right-radius: 0.25em;
+}
+
+.hide-toolbar .ql-toolbar {
+    display: none;
+  }

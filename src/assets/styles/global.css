@@ -1,0 +1,125 @@
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar-x::-webkit-scrollbar {
+  height: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track,
+.custom-scrollbar-x::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb,
+.custom-scrollbar-x::-webkit-scrollbar-thumb {
+  background: #adadad;
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover
+  .custom-scrollbar-x::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+
+/* Limit text */
+.limit-text-1-line {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 1; /* number of lines to show */
+  line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+
+/* css calling effect */
+.call-effect {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  border-radius: 99px;
+}
+
+.call-effect::after, .call-effect::before {
+  --pad: 0px;
+  content: "";
+  display: block;
+  position: absolute;
+  z-index: 0;
+  top: var(--pad);
+  left: var(--pad);
+  right: var(--pad);
+  bottom: var(--pad);
+  border-radius: 50%;
+}
+.call-effect::after {
+  transition: 0.4s;
+}
+
+.call-effect::before {
+  transition: 0.2s;
+}
+/* .call-effect:hover::before {
+  --pad: -15px;
+}
+.call-effect:hover::after {
+  --pad: -30px;
+} */
+
+.call-effect.is-incoming::before {
+  background-color: rgba(39, 174, 96, 0.2);
+  animation: smoothPadBefore 0.6s ease-in alternate-reverse forwards infinite;
+}
+.call-effect.is-incoming::after {
+  background-color: rgba(39, 174, 96, 0.2);
+  animation: smoothPadAfter 0.6s ease-in alternate-reverse forwards infinite;
+}
+
+.call-effect.is-recording::before {
+  background-color: rgba(20, 101, 255, 0.2);
+  animation: smoothPadBefore 0.6s ease-in alternate-reverse forwards infinite;
+}
+.call-effect.is-recording::after {
+  background-color: rgba(20, 101, 255, 0.2);
+  animation: smoothPadAfter 0.6s ease-in alternate-reverse forwards infinite;
+}
+
+@keyframes smoothPadAfter {
+  0% {
+    top: -30px;
+    left: -30px;
+    right: -30px;
+    bottom: -30px;
+  }
+  100% {
+    top: -15px;
+    left: -15px;
+    right: -15px;
+    bottom: -15px;
+  }
+}
+
+@keyframes smoothPadBefore {
+  0% {
+    top: -15px;
+    left: -15px;
+    right: -15px;
+    bottom: -15px;
+  }
+  100% {
+    top: -7px;
+    left: -7px;
+    right: -7px;
+    bottom: -7px;
+  }
+}
+.playback {
+  margin-bottom: 1px;
+  box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.2);
+  background-repeat: 999px;
+}

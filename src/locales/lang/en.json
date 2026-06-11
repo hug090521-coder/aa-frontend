@@ -1,0 +1,1624 @@
+{
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "supervisorGroup": {
+      "title": "Supervisor workspace",
+      "agentManagement": "Agent management",
+      "seatManagement": "Seat management",
+      "callManagement": "Call management",
+      "callHistory": "Call History",
+      "callHistoryDetail": "Call Detail"
+    },
+    "agentGroup": {
+      "title": "Agent workspace",
+      "cmWorking": "CM Working",
+      "knowledgeBase": "Knowledge Base"
+    },
+    "userManagement": {
+      "title": "User Management",
+      "groupList": "List user group",
+      "userList": "List Users",
+      "userRoleList": "List Roles",
+      "userLogging": "User Loggings"
+    },
+    "advanceGroup": {
+      "title": "Advance",
+      "administration": "Administration",
+      "config": "Configuration",
+      "notification": "Notification",
+      "recording": "Call Simulation (Test Only)",
+      "summaryTemplate": "Summary Template",
+      "settingSeatMap": "Seat Map Configuration",
+      "aiGuidance": "AI Guidance",
+      "aiChecklist": "AI Checklist"
+    },
+    "silentMonitoring": "Silent Monitoring",
+    "silentMonitoringDetail": "Detail"
+  },
+  "auth": {
+    "signIn": {
+      "welcome": "Welcome to Agent Assist.",
+      "subtitle": "Continue to login your account",
+      "languageSelector": {
+        "label": "Language",
+        "placeholder": "Select language"
+      }
+    },
+    "signOut": "Sign Out"
+  },
+  "seatingManagement": {
+    "title": "Supervisor Workspace",
+    "dashboardTitle": "Seating Manangement",
+    "device": "devices",
+    "inCall": "In call",
+    "onlineTime": "Online at",
+    "offlineTime": "Offline at",
+    "latestActivity": "Latest activity",
+    "extension": "Extension",
+    "online": "Online",
+    "offline": "Offline",
+    "lastCall": "Last call",
+    "durationCall": "Call Duration",
+    "holdCallTime": "Hold Time",
+    "alertKeyword": "Alert Keyword",
+    "alertTitle": "Alert",
+    "raiseHand": "Raise hand",
+    "messageTitle": "Message",
+    "customerEmotionsTitle": "Customer emotions",
+    "callDetailsTitle": "Call details",
+    "lastCallDetailsTitle": "Last call details",
+    "agentList": "Agent list",
+    "allDevices": "All ({{quantity}} devices)",
+    "allDevice": "All ({{quantity}} device)",
+    "noDevice": "No device",
+    "group": "Team",
+    "selectGroup": "Select Group",
+    "statusGenesys": "Genesys Status",
+    "emotions": {
+      "smile": "Smile",
+      "neutral": "Neutral",
+      "angry": "Angry"
+    },
+    "lastestConversationTitle": "Latest conversation",
+    "callSheet": {
+      "callSheetTitle": "Call information",
+      "agentInfo": "Agent information",
+      "detail": "Detail",
+      "conversationDetailsTitle": "Conversation",
+      "noCall": "No calls",
+      "lastCall": "Last call",
+      "duration": "Call Duration",
+      "callId": "Call ID",
+      "holdingCallTime": "Current Hold Time",
+      "numberOfHold": "Hold Count (Total Hold Time)",
+      "startTime": "Start time",
+      "alertTitle": "Alert Labels",
+      "topic": "Topic",
+      "keywords": "Keywords",
+      "tag": "Tag",
+      "hold": "Hold call",
+      "unhold": "Unhold call",
+      "customerEmotion": "Customer Emotion",
+      "alarmKeyword": "Alarm Keywords",
+      "specialSupervision": "Add to Special Supervision",
+      "agentId": "Agent ID",
+      "status": "Status",
+      "device": "Device",
+      "holdDurationUnit": "s"
+    },
+    "alertSheet": {
+      "title": "Call alert",
+      "unread": "Unread",
+      "read": "Read",
+      "hasNewAlert": "has new alert",
+      "raiseHand": "Raise hand",
+      "callAlert": "Call alert",
+      "showMore": "Show more",
+      "showLess": "Show less",
+      "seeDetails": "See details"
+    },
+    "agentListSheet": {
+      "title": "Agents",
+      "incomingCall": "Incoming",
+      "outGoingCall": "OutGoing",
+      "missedCall": "Missed"
+    },
+    "noPeople": "No one is sitting in this position.",
+    "seatEmpty": "Seat is empty",
+    "ready": "Ready",
+    "stt": "SEAT",
+    "genesysFilter": {
+      "all": "All",
+      "available": "Available",
+      "away": "Away",
+      "busy": "Busy",
+      "offline": "Offline",
+      "break": "Break",
+      "meal": "Meal",
+      "meeting": "Meeting",
+      "training": "Training",
+      "idle": "Idle",
+      "interacting": "Interacting",
+      "communicating": "Communicating",
+      "notResponding": "Not Responding",
+      "afterCallWork": "After Call Work",
+      "hold": "On Hold",
+      "outOfOffice": "Absent"
+    }
+  },
+  "agentManagement": {
+    "title": "Agent management",
+    "statusSummary": {
+      "present": "Present",
+      "incall": "In call",
+      "incomingCall": "Incoming call",
+      "outgoingCall": "Outgoing call",
+      "free": "Available"
+    },
+    "allCall": "All calls",
+    "groupManagement": "Group Management",
+    "layoutManagement": "Layout Management",
+    "specialSupervision": "Special supervision",
+    "seatManagement": "Seat-based Management",
+    "callManagement": "Call-based Management",
+    "presentationManagement": "Presentation management",
+    "callListTable": {
+      "columnHeader": {
+        "time": "Time",
+        "ucid": "UCID",
+        "agentName": "Agent",
+        "group": "Group",
+        "direction": "Direction",
+        "duration": "Duration",
+        "phoneNumber": "Phone Number",
+        "campaign": "Campaign",
+        "checkList": "Checklist",
+        "customerEmotion": "Customer Emotion",
+        "emotionalTrends": "Emotional Trends",
+        "violateQuantity": "Violation Count",
+        "message": "Message",
+        "action": "Action"
+      },
+      "outgoing": "Outgoing",
+      "incoming": "Incoming",
+      "filter": {
+        "label": "Filter",
+        "searchBy": "Search by {{field}}"
+      },
+      "detail": "Detail"
+    }
+  },
+  "knowledgeBase": {
+    "title": "Knowledge Base",
+    "topicTable": {
+      "total": "Totals",
+      "addNew": "Add Topic",
+      "filter": {
+        "tag": "Tag",
+        "priority": "Priority",
+        "datePickerRangePlaceholder": "Pick a date"
+      },
+      "optionTags": {
+        "PL1": "Tag 1",
+        "PL2": "Tag 2",
+        "PL3": "Tag 3"
+      },
+      "optionPriorities": {
+        "1": "Low",
+        "2": "Medium",
+        "3": "High"
+      },
+      "columnHeader": {
+        "id": "ID",
+        "tag": "Folder",
+        "type": "Category",
+        "title": "Topic name",
+        "createdAt": "Created At",
+        "updatedAt": "Updated At",
+        "priority": "Priority",
+        "btnEdit": "Edit",
+        "btnView": "View",
+        "btnDelete": "Delete"
+      }
+    },
+    "createTopicModal": {
+      "title": "Add new Topic",
+      "form": {
+        "title": "Topic name",
+        "titlePlaceholder": "Input...",
+        "priority": "Priority",
+        "priorityPlaceholder": "Choose...",
+        "tag": "Tag",
+        "detailTopicLabel": "Topic detail",
+        "uploadType": {
+          "manual": "Manual",
+          "upload": "Upload file",
+          "link": "Link"
+        },
+        "detailTopicPlaceholder": "Input content topic",
+        "detailTopicLinkPlaceholder": "Input link"
+      },
+      "uploadFile": {
+        "chooseFileLabel": "Choose file",
+        "totalFileEmpty": "Empty",
+        "supportFormat": "Supported formats: .PDF/ .DOCX",
+        "maximumSize": "Maximum size: 10 MB"
+      },
+      "keywordTitle": "Keywords",
+      "keywordPlaceholder": "Input keyword...",
+      "btnAddKeyword": "Add",
+      "btnClose": "Cancel",
+      "btnSubmit": "Save"
+    },
+    "editTopicModal": {
+      "title": "Edit Topic"
+    },
+    "viewTopicModal": {
+      "title": "View Topic"
+    },
+    "deleteTopicModal": {
+      "title": "Delete topic",
+      "messConfirm": "Are you sure you want to delete this topic?",
+      "btnDelete": "Delete",
+      "btnCancel": "Cancel",
+      "titleSuccess": "Success",
+      "messSucces": "Delete topic success",
+      "success": "Successful change"
+    },
+    "updatePriorityModal": {
+      "title": "Update Priority",
+      "messConfirm": "Are you sure you want to update {{priority}} for {{total}} records?",
+      "btnConfirm": "Confirm",
+      "btnCancel": "Cancel",
+      "success": "Update successful.",
+      "updateSuccess": "Update priority successfully."
+    }
+  },
+  "cmWorking": {
+    "title": "CM Working",
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "callStatusModal": {
+      "free": "Free",
+      "inCall": "In call",
+      "finished": "Finished",
+      "endCall": "End call"
+    },
+    "callDetailsModal": {
+      "title": "Call Details",
+      "phoneNumber": "Phone number",
+      "callId": "Call ID",
+      "startTime": "Start time"
+    },
+    "botMessage": {
+      "title": "Negative Sentiment Detected",
+      "message": "I hope for your understanding. I will quickly check for you."
+    },
+    "customerMessage": {
+      "title": "Customer"
+    },
+    "transcription": "Transcription",
+    "conversationTab": "Conversation",
+    "sentimentTab": "Sentiment",
+    "postCallDetails": "Call details",
+    "knowledgeCandidatesModal": {
+      "title": "Knowledge candidates",
+      "noData": "No data",
+      "searchPlaceholder": "Search by keyword...",
+      "transcriptLook": "Look at transcript",
+      "keywordDetected": "Topic detected by the system:",
+      "sendSupport": "Send support",
+      "reload": "Reload",
+      "tablist": {
+        "relatedKnowledge": "Related Knowledge",
+        "reception": "Reception",
+        "navigation": "Navigation"
+      },
+      "linkPublicTitle": "Link Document",
+      "linkPublicHere": "Here",
+      "errorMessage": {
+        "DOCUMENT_NOT_FOUND": "Document '{{docId}}' not found."
+      }
+    },
+    "topicSearch": {
+      "searchTopic": "Search topic",
+      "searching": "Searching",
+      "searchResults": "Search results"
+    },
+    "summaryModal": {
+      "title": "Call Summary",
+      "createPrompt": "Create a prompt",
+      "customerDetails": "Customer details",
+      "customerName": "Customer name",
+      "customerPhone": "Customer phone",
+      "callDetails": "Call details",
+      "edit": "Edit"
+    },
+    "genAI": {
+      "title": "Ask GenAI",
+      "messageLabel": "Input message"
+    },
+    "summary": {
+      "empty": "Empty",
+      "emptyDescription": "Select the Prompt template to summarize\nfor the conversation.",
+      "selectTemplatePlaceholder": "Select template",
+      "selectTemplateLabel": "Summary by",
+      "btnSummary": "Summary",
+      "clickToCopy": "Click to copy",
+      "btnEdit": "Edit",
+      "btnSave": "Save",
+      "btnCopy": "Copy"
+    }
+  },
+  "chat": {
+    "live_chat": "Live Chat",
+    "teams": "Team",
+    "send": "Send",
+    "loading": "Loading...",
+    "no_friends": "No friends available",
+    "online": "Online",
+    "offline": "Offline",
+    "loading_conversation": "Loading conversation...",
+    "start_conversation": "Start a conversation with {{name}}",
+    "message_placeholder": "Message {{name}}...",
+    "consultation_placeholder": "Consultation...",
+    "search_messages": "Search messages...",
+    "loading_previous_messages": "Loading previous messages...",
+    "beginning_of_conversation": "• Beginning of conversation •",
+    "start_chat": "Start Chat",
+    "select_friend_instruction": "Please select a friend from the left side to send a message",
+    "guest": "Guest",
+    "select_friend_placeholder": "Please select a friend...",
+    "status": {
+      "online": "Online",
+      "offline": "Offline",
+      "away": "Away",
+      "busy": "Busy"
+    },
+    "presence": {
+      "statusChanged": "Status Changed",
+      "userIsNow": "{{name}} is now {{status}}"
+    },
+    "tooltip": {
+      "userOnline": "{{name}} is online",
+      "userOfflineSince": "{{name}} was last seen {{time}}",
+      "userStatus": "{{name}} is {{status}}",
+      "availableToChat": "Available to chat"
+    },
+    "system": {
+      "title": "System",
+      "svSupported": "The supervisor has started assisting the operator after receiving the hand-raise signal."
+    }
+  },
+  "widget": {
+    "chat": {
+      "title": "Chat",
+      "subTitle": "Chat with your supervisor",
+      "senderPlaceHolder": "Type your message..."
+    }
+  },
+  "dataTable": {
+    "pagination": {
+      "rowPerPageLabel": "Rows per page",
+      "pageLabel": "Page",
+      "ofLabel": "of",
+      "ofRow": " of",
+      "rowSelected": "row(s) selected."
+    }
+  },
+  "success": "Success",
+  "user": {
+    "title": "User Management",
+    "searchByName": "Search by name...",
+    "fullName": "Full name",
+    "email": "Email",
+    "userName": "Username",
+    "role": "Role",
+    "status": "Status",
+    "action": "Actions",
+    "addUser": "Add User",
+    "refId": "Agent ID",
+    "group": "Group",
+    "btnEdit": "Edit",
+    "search": "Search...",
+    "refreshStatus": "Refresh Status",
+    "checking": "Checking...",
+    "exportUserLoggings": "Export User Loggings List",
+    "tooltipExport": "You can download up to 3000 items of data from the last 30 days.",
+    "validationResult": {
+      "checkComplete": "User status validation completed",
+      "error": "An error occurred while validating user status",
+      "noUsers": "No users to validate",
+      "noValidEmails": "No valid emails to validate",
+      "tooltipText": "Validate status of {{count}} users through validate-users-bulk API"
+    },
+    "roleManagement": {
+      "title": "Role Management",
+      "roleName": "Role name",
+      "description": "Description",
+      "addRole": "Add Role",
+      "editRole": "Edit Success",
+      "deleteRoleTitle": "Delete Permission",
+      "updateRoleTitle": "Edit Permission Information",
+      "permission": "Permission",
+      "selectPermission": "Select Permission",
+      "deleteRoleWarning": "Are you sure you want to delete the permission?",
+      "editSuccess": "Edit role success",
+      "errorMessage": {
+        "required": "Permissions are required."
+      }
+    },
+    "errors": {
+      "AGENT_CANNOT_IN_MULTIPLE_GROUPS": "Agent can not in multiple groups",
+      "QA_CANNOT_IN_ANY_GROUP": "QA/Head/Admin can not select any group"
+    },
+    "modal": {
+      "addTitle": "Create new user",
+      "updateTitle": "Update user information",
+      "deleteTitle": "Delete user",
+      "role": "Role",
+      "group": "Group",
+      "selectGroup": "Select Group",
+      "refId": "Agent ID",
+      "selectRole": "Select Role",
+      "deleteUserWarning": "Are you sure you want to delete the user",
+      "refIdInvalid": "Please enter the same agent ID as your email address.",
+      "messageSuccess": "Edit success"
+    },
+    "logging": {
+      "title": "User Loggings",
+      "table": {
+        "createdAt": "Created at",
+        "updater": "Updater",
+        "role": "Role",
+        "type": "Type",
+        "action": "Action",
+        "description": "Description"
+      },
+      "filter": {
+        "description": "Description",
+        "type": "Type",
+        "role": "Role"
+      },
+      "authentication": "Authentication",
+      "authorization": "Authorization"
+    }
+  },
+  "userGroup": {
+    "title": "List user group",
+    "name": "Group name",
+    "code": "Group code",
+    "status": "Status",
+    "leader": "Members (SV)",
+    "member": "Members (Agent)",
+    "actions": "Action",
+    "btnAdd": "Add user group",
+    "btnEdit": "Edit",
+    "btnDelete": "Delete",
+    "statusCode": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "createModal": {
+      "title": "Add new user group",
+      "messageSuccess": "Add user group success",
+      "messageErrorMember": "User {{user-name}} have in other group",
+      "messageErrorGroupNameExists": "Group name already exists",
+      "placeholderLeader": "Select SV",
+      "placeholderAgent": "Select Agent",
+      "placeholderName": "Enter group name",
+      "placeholderCode": "Enter group code",
+      "requiredName": "Group name is required"
+    },
+    "editModal": {
+      "title": "Edit user group",
+      "messageSuccess": "Edit user group success"
+    },
+    "deleteModal": {
+      "title": "Delete user group",
+      "messageConfirm": "Are you sure you want to delete user group <strong>{{group}}</strong>? This action cannot be undone.",
+      "messageSuccess": "Delete user group success"
+    }
+  },
+  "permission": {
+    "title": "Permission",
+    "role": "Role",
+    "permission": "Permission",
+    "permissions": "Permissions",
+    "action": "Action",
+    "addPermission": "Add Permission",
+    "addRole": "Add Role",
+    "editRole": "Edit Role",
+    "deleteRole": "Delete Role",
+    "editPermission": "Edit Permission",
+    "deletePermission": "Delete Permission"
+  },
+  "recording": {
+    "pageTitle": "Call Simulation (Test Only)",
+    "startRecording": "Start Call",
+    "stopRecording": "Stop Call",
+    "recordingObject": "Call Object",
+    "recordingLang": "Call Language",
+    "gotoCallDetail": "Go to Call Detail"
+  },
+  "common": {
+    "send": "Send",
+    "agent": "Agent (you)",
+    "deleteSuccess": "Delete Success",
+    "deleteCompleted": "Success",
+    "addSuccess": "Success",
+    "addCompleted": "Success",
+    "saveSuccess": "Success",
+    "updateSuccess": "Success",
+    "updateCompleted": "Success",
+    "activeSuccess": "Success",
+    "inactiveSuccess": "Success",
+    "duplicateError": "Error",
+    "success": "Success",
+    "error": "Error",
+    "close": "Close",
+    "back": "Back",
+    "cancel": "Cancel",
+    "save": "Save",
+    "create": "Create",
+    "update": "Update",
+    "delete": "Delete",
+    "notFound": "Not found",
+    "select": "Select",
+    "priority": {
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "tag": {
+      "open": "Open",
+      "stop": "Stopping",
+      "payment": "Payment",
+      "accident": "Accident"
+    },
+    "customer": "Customer",
+    "open": "Open",
+    "stop": "Stopping",
+    "payment": "Payment",
+    "accident": "Accident",
+    "noData": "No data",
+    "copy": "Copy",
+    "select_prompt": "Select Prompt...",
+    "warning": "Warning",
+    "warningFrom": "Warning from {{agentName}}",
+    "channel": "Channel",
+    "content": "Content",
+    "information": "Information",
+    "inbound": "Incoming call",
+    "outbound": "Outgoing call",
+    "sessionExpired": "Your login session has expired.",
+    "accessDenied": "You are not authorized to access this page.",
+    "accessDeniedDescription": "Please log in again.",
+    "agentAccessLimited": "The system has exceeded the limit of concurrent users",
+    "contactAdmin": "Please contact your system administrator.",
+    "all": "All",
+    "fieldRequired": "Field Required",
+    "status": "Status",
+    "group": "Group",
+    "raiseHand": "Raise hand",
+    "requestSupport": "Request support from {{agentName}}",
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "emotion": {
+      "emotionLabel": {
+        "positive": "Positive ",
+        "neutral": "Neutral ",
+        "negative": "Negative "
+      },
+      "emotionTrend": {
+        "up": "up",
+        "down": "down",
+        "sideway": "sideway"
+      }
+    },
+    "copySuccessTitle": "Copy Successful",
+    "copySuccessMessage": "Copied to clipboard",
+    "copyErrorTitle": "Copy Failed",
+    "pleaseTryAgain": "Please try again later",
+    "add": "Add",
+    "datePickerRangePlaceholder": "Select date (yyyy/mm/dd - yyyy/mm/dd)",
+    "clear": "Clear all",
+    "reset": "Reset",
+    "clearFilter": "Clear filter",
+    "ascent": "Asc",
+    "descent": "Desc",
+    "hide": "Hide",
+    "noInfo": "No information"
+  },
+  "genesys": {
+    "status": {
+      "all": "All",
+      "available": "Available",
+      "away": "Away",
+      "busy": "Busy",
+      "offline": "Offline",
+      "break": "Break",
+      "meal": "Meal",
+      "meeting": "Meeting",
+      "training": "Training",
+      "idle": "Idle",
+      "interacting": "Interacting",
+      "communicating": "Communicating",
+      "notResponding": "Not Responding",
+      "afterCallWork": "After Call Work",
+      "hold": "On Hold",
+      "outOfOffice": "Absent"
+    }
+  },
+  "notification": {
+    "title": "Notifications",
+    "titleManual": "Notification",
+    "titleAuto": "Warning",
+    "noNotification": "No notifications",
+    "pleaseTryAgain": "Please try again later",
+    "viewAllActivity": "View All Activity",
+    "markAllAsRead": "Mark all as read",
+    "showMore": "Show More",
+    "showLess": "Show Less",
+    "warningTitleFirst": "Call of",
+    "warningTitleLast": "has new warning."
+  },
+  "configPage": {
+    "title": "Alert Configuration"
+  },
+  "menuConfigTab": {
+    "Emotion": "Emotion",
+    "Length": "Call Length",
+    "Keywords": "Keywords",
+    "Holdcall": "Holdcall",
+    "ConcurrentAccess": "Concurrent Access"
+  },
+  "emotionTab": {
+    "title": "Emotion",
+    "description": "This is threshold alert will see you on the site.",
+    "thresholdLabel": "Threshold",
+    "thresholdPlaceholder": "Please enter emotional threshold",
+    "thresholdDescription": "This is threshold alert will see you on the site (Unit: %).",
+    "saveSuccess": "Update success",
+    "errorMessage": {
+      "min": "Emotion must be greater than 0",
+      "max": "Emotion must be less than or equal to 100"
+    }
+  },
+  "lengthTab": {
+    "title": "Call Duration",
+    "description": "Maximum call duration per call",
+    "lengthLabel": "Duration",
+    "inputPlaceholder": "Enter...",
+    "lengthDescription": "Maximum call duration per call (Unit: seconds).",
+    "idleTimeLabel": "Maximum idle time per call",
+    "idleTimeDescription": "Time from when the CM switches to 'Idle' status until they change to another status. (Unit: seconds).",
+    "notiDisplayTimeLabel": "Maximum display time for alert pop-up",
+    "notiDisplayTimeDescription": "Maximum time the pop-up is displayed on the Supervisor screen (Unit: seconds).",
+    "saveSuccess": "Updated successfully",
+    "errorMessage": "Please enter an integer (1 to n)"
+  },
+  "keywordsTab": {
+    "title": "Keywords",
+    "description": "With this keyword setting, if a keyword is detected during a call, the system will highlight the keyword and send an alert to the SV and operator.",
+    "keywordLabel": "Keyword",
+    "searchPlaceholder": "Search keyword",
+    "btnAdd": "Add",
+    "saveSuccess": "Updated successfully",
+    "addSuccess": "Keyword added successfully",
+    "updateSuccess": "Keyword updated successfully",
+    "type": {
+      "agent": "Agent",
+      "customer": "Customer",
+      "both": "Both"
+    },
+    "color": "Color",
+    "speaker": "Speaker",
+    "table": {
+      "text": "Keyword",
+      "color": "Color",
+      "speaker": "Speaker",
+      "triggerThreshold": "Trigger Times",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At",
+      "action": "Action"
+    },
+    "dialog": {
+      "common": {
+        "selectSpeaker": "Select speaker",
+        "keyword": "Keyword",
+        "keywordPlaceholder": "Enter keyword",
+        "add": "Add",
+        "numberOfKeyword": "Number of occurrences",
+        "highlight": "Highlight keyword",
+        "selectColor": "Select color",
+        "textErrorMessage": "Please enter one or more keywords.",
+        "thresholdErrorMessage": "Select number of times",
+        "colorErrorMessage": "Select color if highlighting is enabled"
+      },
+      "create": {
+        "title": "Create new keyword",
+        "createSuccessTitle": "Added Successfully",
+        "createSuccessDescription": "The keyword has been added successfully.",
+        "createErrorTitle": "Add Failed",
+        "createErrorDescription": "An error occurred while adding the keyword. Please try again.",
+        "duplicateKeyword": "You cannot add duplicate keywords."
+      },
+      "update": {
+        "title": "Edit Keywords"
+      },
+      "delete": {
+        "title": "Confirm Keyword Deletion",
+        "description": "Are you sure you want to delete the keyword “{{keyword}}”?<br>This action cannot be undone."
+      },
+      "multipleDelete": {
+        "title": "Confirm Bulk Deletion of Keywords",
+        "description": "Are you sure you want to delete the selected {{quantity}} keywords?<br>This action cannot be undone.",
+        "deleteSuccessTitle": "Deletion Successful",
+        "deleteSuccessDescription": "The keyword has been deleted successfully.",
+        "deleteErrorTitle": "Deletion Failed",
+        "deleteErrorDescription": "An error occurred while deleting the keyword. Please try again."
+      },
+      "duplicateKeyword": {
+        "validKeywordMessage": "Keyword already exists",
+        "validKeywordMessageDescription": "The system has detected that this keyword already exists in the alert keyword list",
+        "back": "Back",
+        "cancel": "Cancel",
+        "confirmAndReplace": "Confirm & Replace"
+      }
+    }
+  },
+  "holdCallTab": {
+    "title": "Hold Call",
+    "description": "Set call hold threshold. If this threshold is exceeded, the system will send a warning to the SV and the Operator.",
+    "maxHoldCountLabel": "Max hold count",
+    "maxHoldCountPlaceholder": "Enter max hold count",
+    "maxHoldCountDescription": "Maximum number of times an agent can put a call on hold.",
+    "maxHoldDurationLabel": "Max hold duration",
+    "maxHoldDurationPlaceholder": "Enter max hold duration (in seconds)",
+    "maxHoldDurationDescription": "Maximum duration allowed for each hold (in seconds).",
+    "maxTotalHoldDurationLabel": "Max total hold duration",
+    "maxTotalHoldDurationPlaceholder": "Enter max total hold duration (in seconds)",
+    "maxTotalHoldDurationDescription": "Total maximum hold duration allowed per call (in seconds).",
+    "saveSuccess": "Updated successfully"
+  },
+  "concurrentAccessTab": {
+    "title": "Concurrent Access",
+    "description": "The allowed number of users accessing at the same time",
+    "concurrentLabel": "Number of users",
+    "concurrentPlaceholder": "Number of users",
+    "concurrentDescription": "This threshold only applies to users with the Agent role.",
+    "saveSuccess": "Update successful"
+  },
+  "notificationTable": {
+    "title": "Notification",
+    "btnAdd": "Add Notification",
+    "column": {
+      "stt": "Number",
+      "title": "Title",
+      "message": "Message",
+      "recipient": "Receiver",
+      "action": "Action",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At",
+      "searchPlaceholder": "Search by title..."
+    }
+  },
+  "createNotificationModal": {
+    "title": "Add new Notification",
+    "form": {
+      "titleLabel": "Title",
+      "titlePlaceholder": "Input title...",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Input Message...",
+      "recipientsLabel": "Recipients",
+      "recipientField": {
+        "all": "All",
+        "allDescription": "All users in the group you manage.",
+        "group": "Group",
+        "groupDescription": "The group members are selected.",
+        "allUsers": "All Users",
+        "allUsersDescription": "All users in the system.",
+        "selectGroup": "Select Group"
+      },
+      "recipientsAll": "All users",
+      "recipientsAllDes": "Everyone gets this message.",
+      "validRecipientGroupMessage": "Groups are required"
+    },
+    "required": "Field required",
+    "requiredMessage": "Field required",
+    "success": "Add new notification success",
+    "notFound": "No group found"
+  },
+  "editNotificationModal": {
+    "title": "Edit Notification",
+    "success": "Edit Notification success"
+  },
+  "deleteNotificationModal": {
+    "title": "Delete notification",
+    "confirm": "Are you sure you want to delete the notification {{title}}? <br>This action cannot be undone. ",
+    "success": "Delete notification success",
+    "deleteSuccess": "Delete notification success",
+    "btnCancel": "Cancel",
+    "btnDelete": "Delete"
+  },
+  "prompt": {
+    "default": "Default",
+    "one": "General Summary",
+    "two": "Emotional Summary ",
+    "three": "Customer Information"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "report": "Report"
+  },
+  "noRoles": "ロールがありません。管理者に連絡してください",
+  "callHistory": {
+    "title": "Call history",
+    "callHistoryTable": {
+      "columnHeader": {
+        "time": "Start time",
+        "duration": "Call duration",
+        "holdDuration": "Hold duration",
+        "ucid": "Call ID",
+        "agentName": "Agent",
+        "extension": "Extension",
+        "docId": "Doc ID",
+        "group": "Group",
+        "direction": "Call direction",
+        "phone": "Phone number",
+        "checkList": "AI Checklist",
+        "customerSentiment": "Customer sentiment",
+        "violation": "Violation",
+        "goodSignal": "Good signal",
+        "notice": "Note",
+        "tag": "Tag",
+        "action": "Action",
+        "summary": "Summary",
+        "btnDetail": "Detail"
+      },
+      "totalCall": "All Calls",
+      "inbound": "Inbound",
+      "outbound": "Outbound",
+      "searchByUCID": "Search by UCID",
+      "searchByPhone": "Search by Phone Number",
+      "searchByAgent": "Search by Agent",
+      "exportCalls": "Export Call List",
+      "tooltipExport": "Export up to 1000 calls (auto-trim if exceeded)",
+      "columnHidden": {
+        "title": "Display",
+        "all": "Show all",
+        "start": "Start time",
+        "duration": "Call duration",
+        "holdDuration": "Hold duration",
+        "id": "Call ID",
+        "agent": "Agent",
+        "extension": "Extension",
+        "docId": "Doc ID",
+        "group": "Group",
+        "type": "Call direction",
+        "phone": "Phone number",
+        "checkList": "AI Checklist",
+        "sentiment": "Customer sentiment",
+        "violation": "Violation",
+        "goodSignal": "Good signal",
+        "notice": "Note",
+        "tag": "Tag",
+        "actions": "Actions"
+      },
+      "tag": {
+        "placeholder": "Search for tag...",
+        "option": "options"
+      },
+      "filter": {
+        "resetFilter": "Reset filter",
+        "timePeriod": "Time period",
+        "group": "Select a team",
+        "from": "From",
+        "to": "To",
+        "tag": "Tag",
+        "clear": "Clear all",
+        "apply": "Apply",
+        "btnCancel": "Cancel"
+      }
+    }
+  },
+  "callHistoryDetail": {
+    "title": "Call Details",
+    "agent": "Agent",
+    "silence": "Silence",
+    "customer": "Customer",
+    "agentId": "ID",
+    "callInfo": {
+      "title": "Call Info",
+      "id": "Call ID (UCID)",
+      "startTime": "Started at",
+      "duration": "Duration",
+      "phoneNumber": "Phone",
+      "direction": "Direction",
+      "gender": "Gender",
+      "holdTimeQuantity": "Number of Holds",
+      "holdTimeTotal": "Total Hold Time",
+      "holdTime": "Hold Time",
+      "emotionTrend": "Customer Emotion Trend"
+    },
+    "playSpeed": "Play Speed",
+    "copy": "Copy",
+    "summaryTemplatePlaceholder": "Select template",
+    "transcription": "Transcription",
+    "callDetail": "Call Details",
+    "searchCallDetailPlaceholder": "Search call details",
+    "undetermined": "Undetermined",
+    "callSummary": {
+      "title": "Call Summary",
+      "empty": "Empty",
+      "summary": "Summary",
+      "history": "History",
+      "summaryDescription": "Select a summary template to generate a summary for the conversation.",
+      "emptySummary": "No summary available",
+      "templateSelecting": "Select template",
+      "btnCopy": "Copy",
+      "btnEdit": "Edit",
+      "btnSave": "Save",
+      "btnReportError": "Report Error",
+      "historyEmpty": "No history available",
+      "historyActionCreate": "Created summary using template: {{template_name}}",
+      "historyActionEdit": "Edited summary using template: {{template_name}}",
+      "historyActionReportError": "Reported error on summary using template: {{template_name}}",
+      "editSuccess": "Summary edited successfully"
+    },
+    "summary": {
+      "title": "Summary completed",
+      "createSuccess": "Create summary successfully"
+    },
+    "warningLabel": {
+      "title": "Warning Label",
+      "empty": "Empty"
+    },
+    "dataInfo": {
+      "title": "Data Information"
+    },
+    "historyChat": {
+      "title": "Live chat history"
+    },
+    "tags": {
+      "title": "Tags",
+      "currentTags": "Current Tags",
+      "addTags": "Add Tags",
+      "noTagsAdded": "No tags added",
+      "searchPlaceholder": "Search existing tags...",
+      "availableTags": "Available tags:",
+      "createNewTag": "Create New Tag",
+      "enterTagName": "Enter tag name...",
+      "save": "Save",
+      "cancel": "Cancel",
+      "tagExists": "Tag is already added to this call",
+      "tagAddedSuccess": "Tag added successfully",
+      "tagRemovedSuccess": "Tag removed successfully",
+      "createTagFailed": "Failed to create tag",
+      "addTagFailed": "Failed to add tag to call",
+      "removeTagFailed": "Failed to remove tag from call"
+    },
+    "reportErrorSummary": {
+      "title": "Summary Error Report",
+      "empty": "No errors have been reported",
+      "template": "Template",
+      "templateStatus": {
+        "false": "FALSE",
+        "true": "TRUE",
+        "notUsed": "Not used"
+      },
+      "groundTruth": "Ground Truth",
+      "aiSummary": "AI Summary"
+    },
+    "reportErrorModal": {
+      "title": "Summary Error Report",
+      "templateName": "Template name",
+      "errorTick": "Mark as error",
+      "errorDescription": "Error report must include ground-truth information",
+      "btnReportAndEdit": "Report and Edit",
+      "createSuccess": "Error report created successfully",
+      "required": "Please select at least 1 item to report a bug.",
+      "createSuccessTitle": "Report completed",
+      "closeReadOnlyModal": "Close"
+    },
+    "aiKnowledge": {
+      "title": "AI Knowledge Assist"
+    },
+    "askGenAI": {
+      "title": "Ask Gen AI"
+    },
+    "aiChecklist": {
+      "title": "AI Checklist",
+      "total": "Total ({{quantity}})",
+      "mentioned": "Mentioned ({{quantity}})",
+      "notMentioned": "Not mentioned ({{quantity}})"
+    },
+    "memo": {
+      "dialog": {
+        "title": "Add Note",
+        "placeholder": "Enter a note",
+        "content": "Content",
+        "time": "Time",
+        "error_required": "Note content cannot be empty",
+        "saveNote": "Add",
+        "cancelNote": "Cancel",
+        "confirmDelete": "Confirm delete note",
+        "descriptionDelete": "Are you sure you want to delete this note? This action cannot be undone.",
+        "btnDelete": "Delete"
+      },
+      "addSuccess": "Note added successfully",
+      "updateSuccess": "Note updated successfully",
+      "deleteSuccess": "Note deleted successfully"
+    }
+  },
+  "summaryTemplate": {
+    "title": "Summary Template",
+    "total": "Total summary templates",
+    "addNew": "Add new",
+    "summaryTemplateColumn": {
+      "name": "Template name",
+      "type": "Type",
+      "nodeGroupName": "Node group",
+      "node": "Node",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At",
+      "active": "Active",
+      "default": "Default",
+      "action": "Action",
+      "searchPlaceholder": "Enter summary template",
+      "directionFilter": "Node group",
+      "btnEdit": "Edit",
+      "btnDuplicate": "Duplicate"
+    },
+    "summaryTemplateType": {
+      "MAIN": "Main",
+      "FULL": "Full",
+      "BOTH": "Both"
+    },
+    "addTitle": "Add new summary template",
+    "nameLabel": "Template name",
+    "inputNamePlaceholder": "Enter name",
+    "nameRequired": "You must enter a template name",
+    "typeLabel": "Summary type",
+    "typeMain": "Main idea",
+    "typeFull": "Full",
+    "typeBoth": "Both",
+    "nodeGroupLabel": "Node Group",
+    "nodeGroupPlaceholder": "Select Node Group",
+    "nodeNameLabel": "Node Name",
+    "nodeSelectHint": "Select up to 5 nodes below to build a template structure suitable for the call type:",
+    "nodeMaxError": "You have reached the maximum of 5 nodes for one summary template",
+    "createModal": {
+      "title": "Add new summary template",
+      "success": "Add summary template successfully.",
+      "form": {
+        "name": "Template name",
+        "namePlaceholder": "Enter name",
+        "nameRequired": "You must enter a template name",
+        "type": "Summary type",
+        "nodeGroup": {
+          "label": "Node Group",
+          "placeholder": "Select Node Group"
+        },
+        "nodeName": {
+          "label": "Node Name",
+          "selectHint": "Select up to 5 nodes below to build a template structure suitable for the call type:",
+          "maxError": "You have reached the maximum of 5 nodes for one summary template",
+          "minError": "You must select at least 1 node"
+        },
+        "errors": {
+          "SUMMARY_TEMPLATE_NAME_EXISTS": "Template name already exists"
+        }
+      }
+    },
+    "editModal": {
+      "title": "Edit summary template",
+      "success": "Edit summary template successfully.",
+      "confirmEdit": "Confirm Summary Edit",
+      "description": "Are you sure you want to edit the summary content?"
+    },
+    "duplicateModal": {
+      "title": "Duplicate summary template",
+      "success": "Duplicate summary template successfully.",
+      "submit": "Create"
+    },
+    "activeModal": {
+      "activeTitle": "Activate summary template",
+      "deactiveTitle": "Deactivate summary template",
+      "activatedSuccess": "Change successfully.",
+      "deactivatedSuccess": "Change successfully.",
+      "confirmActivate": "Are you sure you want to activate this summary template?",
+      "confirmDeactivate": "Are you sure you want to deactivate this summary template?",
+      "activate": "Activate",
+      "deactivate": "Deactivate"
+    },
+    "deleteModal": {
+      "title": "Delete summary template",
+      "confirm": "Are you sure you want to delete the summary template “{{name}}”?<br>This action cannot be undone.",
+      "success": "Delete summary template successfully."
+    }
+  },
+  "settingSeatMap": {
+    "total": "All layouts",
+    "title": "Seat Map Configuration",
+    "table": {
+      "columnHeader": {
+        "name": "Layout Name",
+        "branch": "Branch",
+        "createdAt": "Created At",
+        "updatedAt": "Updated At",
+        "action": "Action",
+        "btnEdit": "Edit",
+        "btnDelete": "Delete"
+      },
+      "filter": {
+        "searchPlaceholder": "Enter layout name",
+        "branchPlaceholder": "Branch: All"
+      },
+      "addNew": "Create layout"
+    },
+    "seatMap": {
+      "layout": {
+        "label": "Layout Name",
+        "placeholder": "Enter layout name"
+      },
+      "branch": {
+        "location": {
+          "kanayama": "Kanayama",
+          "nisshin": "Nisshin",
+          "other": "Other"
+        },
+        "label": "Branch",
+        "labelFilter": "Branch",
+        "placeholder": "Select a branch",
+        "notFound": "No branches found.",
+        "addNew": "Add new"
+      },
+      "floor": {
+        "label": "Floor",
+        "placeholder": "Select a floor",
+        "notFound": "No floors found.",
+        "addNew": "Add new"
+      },
+      "editTable": "Edit layout",
+      "createTable": "Create layout",
+      "gridLayout": "Grid Layout",
+      "action": "Action",
+      "null": "Empty",
+      "notUsed": "Not used",
+      "anonymous": "Anonymous",
+      "details": "Details",
+      "dialog": {
+        "editSeat": {
+          "title": "Create a Seat",
+          "name": "Seat",
+          "extension": "Extension Number (Ext)",
+          "placeholderExt": "Enter extension number",
+          "seatId": "Seat ID",
+          "btnCancel": "Cancel",
+          "btnUpdate": "Update"
+        },
+        "deleteSeat": {
+          "title": "Delete Seat",
+          "description": "Are you sure you want to delete the seat of device <strong>{{seatId}}</strong>? This action will delete all information related to that seat.",
+          "btnDelete": "Delete",
+          "btnCancel": "Cancel",
+          "confirmDelete": "Confirm delete seat",
+          "confirm": "Confirm",
+          "descriptionDelete": "The system has detected that changing the grid will result in the deletion of <strong>{{number}}</strong> configured seat(s).",
+          "influenceScope": "Scope of influence"
+        },
+        "deleteSeatMap": {
+          "title": "Confirm Delete Layout",
+          "description": "Are you sure you want to delete <strong>{{name}}</strong>? This layout cannot be restored after deletion.",
+          "btnDelete": "Delete",
+          "btnCancel": "Cancel"
+        },
+        "layoutEdit": {
+          "title": "Edit Rows and Columns",
+          "description": "Editing may affect previously configured seats.",
+          "btnCancel": "Cancel",
+          "btnUpdate": "Update",
+          "requiredMessage": "Please enter full Seat ID and Phone Code (Ext) for all seats"
+        },
+        "addBranch": {
+          "title": "Add New Branch",
+          "label": "Branch Name",
+          "placeholder": "Enter branch name",
+          "btnCancel": "Cancel",
+          "btnAdd": "Add"
+        },
+        "addFloor": {
+          "title": "Add New Floor",
+          "label": "Floor Name",
+          "placeholder": "Enter floor name"
+        }
+      },
+      "errorMessage": {
+        "name": {
+          "required": "Layout name is required.",
+          "maxLength": "Layout name can have a maximum of {{halfWidth}} half-width characters or {{fullWidth}} full-width characters."
+        },
+        "branch": {
+          "required": "Branch name is required.",
+          "existing": "Branch name already exists. Please enter a different name.",
+          "maxLength": "Branch name can have a maximum of {{halfWidth}} half-width characters or {{fullWidth}} full-width characters."
+        },
+        "floor": {
+          "required": "Floor name is required.",
+          "existing": "Floor name already exists. Please enter a different name.",
+          "maxLength": "Floor name can have a maximum of {{halfWidth}} half-width characters or {{fullWidth}} full-width characters."
+        },
+        "layout": {
+          "x": "X coordinate on the map must be greater than 0.",
+          "y": "Y coordinate on the map must be greater than 0."
+        },
+        "seatId": {
+          "required": "Seat ID is required.",
+          "existing": "Seat ID already exists in this layout. Please enter a different Seat ID.",
+          "maxLength": "Seat ID can have a maximum of {{halfWidth}} half-width characters or {{fullWidth}} full-width characters."
+        },
+        "extension": {
+          "required": "Extension number is required.",
+          "existing": "This extension number is already in use. Please enter a different one.",
+          "maxLength": "Extension number can have a maximum of {{halfWidth}} half-width characters.",
+          "allowedHalfWidth": "Only half-width characters are allowed.",
+          "specialCharacters": "Special characters are not allowed."
+        }
+      },
+      "btnCancel": "Cancel",
+      "btnAdd": "Create",
+      "btnUpdate": "Update"
+    },
+    "notification": {
+      "notNullSeat": "Seat name or ID cannot be empty.",
+      "createdSuccess": "Layout created successfully",
+      "updatedSuccess": "Layout updated successfully",
+      "deleteSuccess": "Layout deleted successfully",
+      "requiredField": "You must fill in these fields."
+    }
+  },
+  "presentSeatManagement": {
+    "location": "Branch",
+    "selectLocation": "Select branch",
+    "floor": "Floor",
+    "prompt": "Please select a layout to monitor."
+  },
+  "errors": {
+    "title": "Error",
+    "somethingWentWrong": "Something went wrong",
+    "USER_GROUP_HAS_USERS": "Cannot delete a group that has users",
+    "MAX_TOTAL_REQUEST_SUMMARY": "You have summarized up to 3 times",
+    "SUMMARY_TEMPLATE_ALREADY_EXISTS": "The summary template has already been used",
+    "MAX_TOTAL_AI_CHECKLIST": "The system has reached the maximum threshold of 15 records.",
+    "CREATE_LAYOUT_ALREADY_EXIST": "Layout {{branch}}_{{floor}}_{{name}} already exists. Please choose a different layout name.",
+    "UPDATE_LAYOUT_ALREADY_EXIST": "Layout {{branch}}_{{floor}}_{{name}} already exists. Please choose a different layout name.",
+    "SEAT_EXTENSION_ALREADY_EXIST": "This extension number already exists in other layouts. Please set a different extension number.",
+    "AI_GUIDANCE_ALREADY_EXIST": "The AI Guidance set named '{{name}}' assigned to group '{{groupName}}' already",
+    "GROUP_ASSOCIATED_AI_GUIDANCE": "This team cannot be deleted because it is associated with an AI Guidance Set.",
+    "INTERNAL_SERVER_ERROR": "A call shorter than 3 sentences or under 40 characters cannot be summarized."
+  },
+  "aiGuidance": {
+    "title": "AI Guidance",
+    "total": "All",
+    "aiGuidanceColumn": {
+      "name": "AI Guidance Set",
+      "groupName": "Team",
+      "tagQuantity": "Number of Tags",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At",
+      "active": "Enable",
+      "action": "Action",
+      "btnEdit": "Edit",
+      "btnDuplicate": "Duplicate",
+      "btnDelete": "Delete"
+    },
+    "addNew": "Create New",
+    "searchPlaceholder": "Enter AI Guidance set name to search",
+    "modalActive": {
+      "activeSpecialPrompt": "Group {{groupName}} is currently using the AI Guidance set {{guidanceActivatedName}}. This action will deactivate the set {{guidanceActivatedName}} and replace it with the set {{guidanceSelectedName}}.",
+      "inactivePrompt": "Do you want to disable the AI ​​Guidance Set {{guidanceSelectedName}} that is assigned to Group {{groupName}}?",
+      "activePrompt": "Do you want to enable AI Guidance Set {{guidanceSelectedName}} for Group {{groupName}}?",
+      "confirmInactive": "Deactivate AI Guidance Set",
+      "confirmActive": "Activate AI Guidance Set",
+      "changeAiGuidance": "Activate AI Guidance Set",
+      "btnActive": "Activate",
+      "btnSubmit": "Agree"
+    },
+    "modalCloseCreateTag": {
+      "title": "Cancel Creation",
+      "description": "Are you sure you want to cancel creating the tag? Any data you have entered will be permanently lost.",
+      "btnCancel": "Cancel",
+      "btnSubmit": "Agree"
+    },
+    "modalDelete": {
+      "title": "Delete AI Guidance",
+      "description": "Are you sure you want to delete this AI Guidance set? <strong>{{name}}</strong>",
+      "success": "Delete AI Guidance successfully!",
+      "btnCancel": "Cancel",
+      "btnDelete": "Delete"
+    },
+    "modalDuplicate": {
+      "title": "Duplicate AI Guidance Set"
+    },
+    "modalAlarmUpdate": {
+      "title": "Confirm Editing Active AI Guidance",
+      "description": "This AI Guidance set is <strong>currently active</strong>. After editing, it will be saved in an inactive state.",
+      "btnCancel": "Cancel",
+      "btnSubmit": "Confirm"
+    },
+    "settingAiGuidance": {
+      "title": "Create AI Guidance Set",
+      "editTitle": "Edit AI Guidance Set",
+      "name": {
+        "label": "AI Guidance Name",
+        "placeholder": "Enter name"
+      },
+      "team": {
+        "label": "Select Team",
+        "placeholder": "Select a team"
+      },
+      "guidanceTag": {
+        "title": "Guidance Tags",
+        "addTag": "Add Tag",
+        "noTag": {
+          "label": "Empty",
+          "description": "No tags have been added"
+        },
+        "instruction": "Instruction"
+      },
+      "createTag": {
+        "title": "Create new tag",
+        "editTitle": "Edit tag",
+        "type": {
+          "label": "Tag Type",
+          "placeholder": "Select tag type"
+        },
+        "name": {
+          "label": "Tag name",
+          "placeholder": "Enter tag name"
+        },
+        "signal": {
+          "label": "Signal Type",
+          "placeholder": "Select signal type",
+          "keyword": "Keyword",
+          "emotion": "Emotion",
+          "type": {
+            "positiveSignal": "Positive Signal",
+            "violation": "Violation",
+            "notice": "Notice"
+          }
+        },
+        "role": {
+          "customer": "Customer",
+          "agent": "Agent"
+        },
+        "emotionCondition": {
+          "condition": "Condition",
+          "emotionScore": "Emotion Score",
+          "sentimentScore": "Sentiment Score"
+        },
+        "keyword": {
+          "label": "List of keywords for {{role}}'s utterances",
+          "description": "The system will display AI Guidance when it detects {{role}} reflecting one of the words from the list below",
+          "placeholder": "Add keyword"
+        },
+        "emotion": {
+          "label": "Emotion",
+          "positive": "Positive",
+          "negative": "Negative",
+          "condition": "Condition",
+          "emotionScore": "Emotion Score",
+          "sentimentScore": "Sentiment Score"
+        },
+        "description": {
+          "label": "Tag Content",
+          "placeholder": "Enter content here"
+        }
+      },
+      "deleteTag": {
+        "title": "Delete AI Guidance Tag",
+        "description": "Are you sure you want to delete the tag <strong>{{name}}</strong>? This action cannot be undone."
+      },
+      "errorMessage": {
+        "error": "Unable to create tag",
+        "name": {
+          "required": "AI Guidance tag set name is required."
+        },
+        "group": {
+          "required": "Please select a team."
+        },
+        "tag": {
+          "name": "Tag name cannot be empty.",
+          "type": "Tag type cannot be empty.",
+          "signal": "Signal type cannot be empty.",
+          "channel": "Speech channel cannot be empty.",
+          "keyword": {
+            "required": "You must enter at least 1 keyword.",
+            "existing": "The keyword {{newKeyword}} is already registered in the {{roleText}} speech channel for this AI guidance set."
+          },
+          "description": {
+            "required": "Tag description cannot be empty.",
+            "maxLength": "Tag description cannot exceed {{keyLength}} characters."
+          },
+          "goodSignal": "Good signal tag only applies to positive emotional signals in the Customer Speaking channel.",
+          "negative": "{{typeText}} tag only applies to negative emotional signals.",
+          "sentimentScore": "Sentiment Score cannot be empty.",
+          "notNull": "{{path}} cannot be empty.",
+          "emotion": {
+            "required": "You must select an emotion type.",
+            "existing": "The emotion card “{{emotionText}}” has already been registered in the “{{roleText}}” utterance channel of this AI Guidance set.",
+            "limited": "Please enter a number greater than 0 and less than or equal to 1."
+          }
+        }
+      },
+      "btnAdd": "Add",
+      "btnUpdate": "Update",
+      "btnCancel": "Cancel"
+    },
+    "notification": {
+      "maxCreateTag": "You cannot add more tags. Each AI Guidance set can contain up to 10 tags.",
+      "createSuccess": "AI Guidance set created successfully.",
+      "createTagSuccess": "Tag created successfully",
+      "updateSuccess": "AI Guidance set updated successfully.",
+      "activeSuccess": "AI Guidance activated successfully."
+    }
+  },
+  "aiChecklist": {
+    "title": "AI Checklist",
+    "table": {
+      "columnHeader": {
+        "name": "AI Checklist",
+        "createdAt": "Created At",
+        "updatedAt": "Updated At",
+        "active": "Active",
+        "action": "Action"
+      },
+      "total": "All records",
+      "inbound": "Inbound",
+      "outbound": "Outbound",
+      "addNew": "Add new AI checklist",
+      "searchPlaceholder": "Input to search"
+    },
+    "type": {
+      "static": "Static",
+      "dynamic": "Dynamic"
+    },
+    "addNew": "Add new",
+    "createModal": {
+      "title": "AI Checklist - Add new",
+      "form": {
+        "name": "Name AI Checklist",
+        "nameInputPlaceholder": "Input",
+        "type": "Type",
+        "direction": "Direction",
+        "method": "Method search",
+        "descriptionMethodOR": "If any keyword in this list is spoken, the condition is satisfied.",
+        "descriptionMethodAND": "All keywords must be uttered to satisfy the condition.",
+        "keywords": "Keywords",
+        "keywordInputPlaceholder": "Input keyword"
+      },
+      "enter": "enter",
+      "messageSuccess": "Create new AI Checklist success"
+    },
+    "editModal": {
+      "title": "AI Checklist - Edit",
+      "messageSuccess": "Edit AI Checklist success"
+    },
+    "deleteModal": {
+      "title": "Delete AI Checklist",
+      "confirm": "Are you sure you want to delete the AI Checklist",
+      "success": "Delete success",
+      "btnCancel": "Cancel",
+      "btnDelete": "Delete"
+    },
+    "activeModal": {
+      "title": "Active AI Checklist",
+      "offActive": "Off",
+      "onActive": "On",
+      "messageConfirmActivate": "Are you sure you want to activate the AI Checklist {{name}}?",
+      "messageConfirmInactivate": "Are you sure you want to deactivate the AI Checklist {{name}}?",
+      "messageSuccessActivate": "The specified AI Checklist has been activated.",
+      "messageSuccessInactivate": "The specified AI Checklist has been deactivated.",
+      "messageSuccess": "Change success.",
+      "messageEnableMax": "The system has reached the maximum threshold of 15 records."
+    },
+    "errorMessage": {
+      "required": "AI checklist name is required.",
+      "keyword": {
+        "required": "Please enter one or more keywords.",
+        "duplicate": "You cannot add duplicate keywords."
+      }
+    }
+  },
+  "silentMonitoring": {
+    "title": "Silent Monitoring",
+    "tab": {
+      "summary": "Summary",
+      "info": "Information",
+      "conversation": "Conversation",
+      "genAI": "GenAI"
+    },
+    "infoAgent": {
+      "duration": "Duration",
+      "emotionCustomer": "Customer Emotion"
+    },
+    "warningLabel": {
+      "title": "Warning Label"
+    },
+    "infoCall": {
+      "agentId": "Agent ID",
+      "callId": "Call ID",
+      "startTime": "Start time",
+      "holdingDuration": "Holding duration",
+      "holdCount": "Hold count",
+      "holdDuration": "hold duration",
+      "holdCountUnit": "",
+      "holdDurationUnit": "s"
+    },
+    "aiGuidance": {
+      "title": "AI Guidance",
+      "all": "All"
+    },
+    "aiKnowledge": {
+      "title": "AI Knowledge Assist",
+      "systemDetectLabel": "The system detected the topic"
+    },
+    "endCall": {
+      "title": "End Call",
+      "backToAgentManagement": "Back to Agent Management"
+    }
+  },
+  "alertList": {
+    "description": {
+      "keyword-highlight": {
+        "customer": "Alert keyword detected - Customer",
+        "agent": "Alert keyword detected - Agent"
+      },
+      "emotion-negative-customer": "Negative customer",
+      "max-hold-duration": "Exceeded hold time",
+      "max-hold-duration-call": "Exceeded total hold time",
+      "max-hold-count-call": "Exceeded number of holds",
+      "max-duration-call": "Call too long",
+      "raise-hand": "Agent raised hand",
+      "live-chat": "New message received",
+      "max-idle-time": "Exceeded idle time"
+    }
+  },
+  "alertToastMessage": {
+    "title": "The call from {{fullName}} requires your attention",
+    "titleChat": "You have a new message",
+    "newCallin": "You have a new call",
+    "newCallout": "Call already connected",
+    "viewCallDetail": "View call details",
+    "warningLabel": {
+      "warning": "Warning",
+      "caution": "Caution",
+      "action-required": "Action Required"
+    },
+    "description": {
+      "keyword-highlight": "Warning keyword detected",
+      "emotion-negative-customer": "Negative customer",
+      "max-hold-duration": "Exceeded hold time",
+      "max-hold-duration-call": "Exceeded total hold time",
+      "max-hold-count-call": "Exceeded number of holds",
+      "max-duration-call": "Call too long",
+      "raise-hand": "Agent raised hand",
+      "live-chat": "New message received",
+      "max-idle-time": "Exceeded idle time"
+    }
+  },
+  "settingHeader": {
+    "title": "Settings",
+    "description": "Configure your preferences",
+    "alertPopupToggle": {
+      "label": "Alert toast",
+      "description": "Enable or disable alert popups for incoming calls that require attention"
+    }
+  }
+}

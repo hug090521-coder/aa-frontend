@@ -1,0 +1,100 @@
+name: deploy-tyo-staging-workflow
+on:
+    workflow_dispatch:
+    push:
+        tags:
+            - 'v*-vtb-uat'
+env:
+    PLATFORM: linux/amd64
+    SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
+jobs:
+    test:
+        name: Test ${{github.repository}}-${{github.ref_name}}
+        runs-on: ubuntu-24.04
+        steps:
+        - name: Get code from repo
+          uses: actions/checkout@v3
+        - uses: pnpm/action-setup@v4
+          name: Install pnpm
+          with:
+            version: 9
+            run_install: false
+
+        - name: Install Node.js
+          uses: actions/setup-node@v4
+          with:
+            node-version: 20
+            cache: 'pnpm'
+            
+        - name: Install dependencies
+          run: pnpm install
+        - name: Run lint
+          run: pnpm lint
+
+    build-staging:
+      name: Build Staging ${{ github.repository }}-${{github.ref_name}}
+      needs: [ test ]
+      runs-on: ubuntu-24.04
+      steps:
+        - name: Set up Docker Buildx
+          uses: docker/setup-buildx-action@v3
+        - name: Checkout source code
+          uses: actions/checkout@v3
+        - name: Configure AWS credentials
+          uses: aws-actions/configure-aws-credentials@v4 # More information on this action can be found below in the 'AWS Credentials' section
+          with:
+            # role-to-assume: arn:aws:iam::446696183657:role/beme-github-actions-role
+            aws-region: ap-southeast-1
+            aws-access-key-id: ${{ secrets.STAGING_TYO_ECR_ACCESS_KEY }}
+            aws-secret-access-key: ${{ secrets.STAGING_TYO_ECR_SECRET_KEY }}
+
+        - name: Login to Amazon ECR
+          id: login-ecr
+          uses: aws-actions/amazon-ecr-login@v2
+        
+        - name: Build, tag, and push docker image to Amazon ECR
+          env:
+            REGISTRY: ${{ steps.login-ecr.outputs.registry }}
+            REPOSITORY: nami-products/assist-frontend
+            IMAGE_TAG: ${{ github.ref_name }}
+            PLATFORM: linux/amd64
+            VITE_BASE_URL: https://vtb-aa-uat.namisense.ai
+            VITE_DASHBOARD_URL: https://vtb-aa-uat.namisense.ai
+            VITE_DASHBOARD_ID: 28054c5f-6067-4bff-8dd6-bda7d73977b3
+            VITE_KEYCLOAK_URL: https://vtb-id-uat.namisense.ai
+            VITE_KEYCLOAK_CLIENT_ID: agent-assist
+            VITE_KEYCLOAK_REALM: vtb-qc
+            SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
+            VITE_FIREBASE_API_KEY: AIzaSyAGcY16G_k848Ct5_X05pYxOCCDt4hwwRw
+            VITE_FIREBASE_TOKEN_VAPID_KEY: BP8W9Ms_2_SZjjYQ86Vheua4pmODzhJWfMoMTT1Pva2YeVCx9PgZAijHFOnUVxe8pPdT0mrPBFFXztmplD-Rr6U
+          run: |
+              docker build . -t $REGISTRY/$REPOSITORY:$IMAGE_TAG --build-arg="PLATFORM=$PLATFORM" --build-arg="SENTRY_AUTH_TOKEN=$SENTRY_AUTH_TOKEN" --build-arg="VITE_DASHBOARD_URL=$VITE_DASHBOARD_URL" --build-arg="VITE_BASE_URL=$VITE_BASE_URL" --build-arg="VITE_DASHBOARD_ID=$VITE_DASHBOARD_ID" --build-arg="VITE_KEYCLOAK_URL=$VITE_KEYCLOAK_URL" --build-arg="VITE_KEYCLOAK_CLIENT_ID=$VITE_KEYCLOAK_CLIENT_ID" --build-arg="VITE_KEYCLOAK_REALM=$VITE_KEYCLOAK_REALM" --build-arg="VITE_FIREBASE_API_KEY=$VITE_FIREBASE_API_KEY" --build-arg="VITE_FIREBASE_TOKEN_VAPID_KEY=$VITE_FIREBASE_TOKEN_VAPID_KEY"
+              docker push $REGISTRY/$REPOSITORY:$IMAGE_TAG
+
+    deploy-staging: 
+      name: Deploy TYO Staging ${{ github.repository }}-${{github.ref_name}}
+      needs: [ build-staging ]
+      runs-on: ubuntu-24.04
+      steps: 
+        - name: Set up Git
+          run: |
+            git config --global user.name "github-actions[bot]"
+            git config --global user.email "github-actions[bot]@users.noreply.github.com"
+            git config --global init.defaultBranch main
+
+        - name: Checkout ops repository
+          uses: actions/checkout@v3
+          with:
+            repository: nami-products/voicegate-deployment  # Update with your GitHub repo
+            ref: vtb
+            ssh-key: ${{ secrets.DEVOPS_REPO_KEY }}
+            # path: sources
+        
+        - name: Update deployment file
+          run: |
+            DEPLOYMENT_FILE="agent-assist/frontend.yaml"
+            yq e -i '.spec.template.spec.containers[0].image = "${{ vars.STAGING_TYO_REPO_SERVER }}/${{ github.repository }}:${{ github.ref_name }}"' "$DEPLOYMENT_FILE"
+            
+            git add .
+            git commit -m "Update Staging Version ${{github.repository}}-${{github.ref_name}}"
+            git push

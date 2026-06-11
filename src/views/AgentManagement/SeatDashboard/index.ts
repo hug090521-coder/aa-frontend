@@ -1,0 +1,1 @@
+export { SeatDashboard } from "./SeatDashboard";

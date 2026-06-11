@@ -1,0 +1,1614 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "dashboard": "Trang chủ",
+    "supervisorGroup": {
+      "title": "Giám sát viên",
+      "agentManagement": "Quản lý Agent",
+      "seatManagement": "Quản lý theo chỗ ngồi",
+      "callManagement": "Quản lý theo cuộc gọi",
+      "callHistory": "Lịch sử cuộc gọi",
+      "callHistoryDetail": "Chi tiết cuộc gọi"
+    },
+    "agentGroup": {
+      "title": "Tư vấn viên",
+      "cmWorking": "Làm việc CM",
+      "knowledgeBase": "Cơ sở tri thức"
+    },
+    "userManagement": {
+      "title": "Quản lý người dùng",
+      "groupList": "Danh sách nhóm người dùng",
+      "userList": "Danh sách người dùng",
+      "userRoleList": "Danh sách quyền",
+      "userLogging": "Nhật ký sử dụng"
+    },
+    "advanceGroup": {
+      "title": "Nâng cao",
+      "config": "Cấu hình",
+      "administration": "Cài đặt",
+      "notification": "Thông báo",
+      "settingSeatMap": "Cấu Hình Bản Đồ Chỗ Ngồi",
+      "aiGuidance": "AI Guidance",
+      "recording": "Giả lập cuộc gọi",
+      "summaryTemplate": "Mẫu tóm tắt",
+      "aiChecklist": "AI Checklist"
+    },
+    "silentMonitoring": "Giám sát trực tiếp",
+    "silentMonitoringDetail": "Chi tiết"
+  },
+  "auth": {
+    "signIn": {
+      "welcome": "Chào mừng đến với Agent Assist.",
+      "subtitle": "Tiếp tục để đăng nhập vào tài khoản của bạn",
+      "languageSelector": {
+        "label": "Ngôn ngữ",
+        "placeholder": "Chọn ngôn ngữ"
+      }
+    },
+    "signOut": "Đăng Xuất"
+  },
+  "seatingManagement": {
+    "title": "Giám sát viên",
+    "dashboardTitle": "Quản lý chỗ ngồi",
+    "inCall": "Đang trong cuộc gọi",
+    "onlineTime": "Thời gian online",
+    "offlineTime": "Thời gian offline",
+    "latestActivity": "Hoạt động mới nhất",
+    "extension": "Thiết bị",
+    "online": "Đang hoạt động",
+    "offline": "Ngoại tuyến",
+    "lastCall": "Cuộc gọi gần nhất",
+    "durationCall": "Thời lượng cuộc gọi",
+    "holdCallTime": "Thời gian giữ máy",
+    "alertKeyword": "Từ khóa cảnh báo",
+    "alertTitle": "Cảnh báo",
+    "raiseHand": "Giơ tay",
+    "messageTitle": "Tin nhắn",
+    "customerEmotionsTitle": "Cảm xúc KH",
+    "callDetailsTitle": "Chi tiết cuộc gọi",
+    "lastCallDetailsTitle": "Chi tiết cuộc gọi cuối",
+    "agentList": "Danh sách Agent",
+    "allDevices": "Tất cả ({{quantity}} thiết bị)",
+    "allDevice": "Tất cả ({{quantity}} thiết bị)",
+    "noDevice": "No device",
+    "group": "Nhóm",
+    "selectGroup": "Chọn nhóm",
+    "statusGenesys": "Trạng thái Genesys",
+    "emotions": {
+      "smile": "Vui vẻ",
+      "neutral": "Bình thường",
+      "angry": "Tức giận"
+    },
+    "lastestConversationTitle": "Trích hội thoại cuối",
+    "callSheet": {
+      "callSheetTitle": "Thông tin cuộc gọi",
+      "agentInfo": "Thông tin Điện thoại viên",
+      "detail": "Chi tiết",
+      "conversationDetailsTitle": "Chi tiết hội thoại",
+      "noCall": "Không có cuộc gọi",
+      "lastCall": "Cuộc gọi gần nhất",
+      "duration": "Thời lượng cuộc gọi",
+      "callId": "Call ID",
+      "holdingCallTime": "Thời gian giữ máy hiện tại",
+      "numberOfHold": "Số lần đã giữ máy (tổng thời gian giữ máy)",
+      "startTime": "Bắt đầu lúc",
+      "alertTitle": "Nhãn cảnh báo",
+      "topic": "Chủ đề",
+      "keywords": "Từ khóa",
+      "tag": "Nhãn",
+      "hold": "Giữ máy",
+      "unhold": "Bỏ giữ máy",
+      "customerEmotion": "Cảm xúc khách hàng",
+      "alarmKeyword": "Từ khoá cảnh báo",
+      "specialSupervision": "Thêm vào giám sát đặc biệt",
+      "agentId": "Agent ID",
+      "status": "Trạng thái",
+      "device": "Thiết bị",
+      "holdDurationUnit": "s"
+    },
+    "alertSheet": {
+      "title": "Cảnh báo cuộc gọi",
+      "unread": "Chưa đọc",
+      "read": "Đã đọc",
+      "hasNewAlert": "có cảnh báo mới",
+      "raiseHand": "Giơ tay",
+      "callAlert": "Cảnh báo cuộc gọi",
+      "showMore": "Xem thêm",
+      "showLess": "Ẩn bớt",
+      "seeDetails": "Xem chi tiết"
+    },
+    "agentListSheet": {
+      "title": "Danh sách Agent",
+      "incomingCall": "Gọi đến",
+      "outGoingCall": "Gọi đi",
+      "missedCall": "Gọi nhỡ"
+    },
+    "noPeople": "Không có ai đang ngồi vị trí này",
+    "seatEmpty": "Đang trống",
+    "ready": "Sẵn sàng hoạt động",
+    "stt": "STT",
+    "genesysFilter": {
+      "all": "Tất cả",
+      "available": "Available",
+      "away": "Away",
+      "busy": "Busy",
+      "offline": "Offline",
+      "break": "Break",
+      "meal": "Meal",
+      "meeting": "Meeting",
+      "training": "Training",
+      "idle": "Idle",
+      "interacting": "Interacting",
+      "communicating": "Communicating",
+      "notResponding": "Not Responding",
+      "afterCallWork": "After Call Work",
+      "hold": "On Hold",
+      "outOfOffice": "Absent"
+    }
+  },
+  "agentManagement": {
+    "title": "Quản lý Agent",
+    "statusSummary": {
+      "present": "Hiện diện",
+      "incall": "Đang trong cuộc gọi",
+      "incomingCall": "Gọi đến",
+      "outgoingCall": "Gọi đi",
+      "free": "Đang rảnh"
+    },
+    "allCall": "Tất cả cuộc gọi",
+    "groupManagement": "Quản lý theo nhóm",
+    "layoutManagement": "Quản lý theo bố cục",
+    "specialSupervision": "Giám sát đặc biệt",
+    "seatManagement": "Quản lý theo chỗ ngồi",
+    "callManagement": "Quản lý theo cuộc gọi",
+    "presentationManagement": "Quản lý cách trình bày",
+    "callListTable": {
+      "columnHeader": {
+        "time": "Thời gian",
+        "ucid": "UCID",
+        "agentName": "Agent",
+        "group": "Nhóm",
+        "direction": "Hướng",
+        "duration": "Thời lượng",
+        "phoneNumber": "Số điện thoại",
+        "campaign": "Chiến dịch",
+        "checkList": "Checklist",
+        "customerEmotion": "Cảm xúc khách hàng",
+        "emotionalTrends": "Xu hướng cảm xúc",
+        "violateQuantity": "Số lần vi phạm",
+        "message": "Tin nhắn",
+        "action": "Hành động"
+      },
+      "outgoing": "Gọi đi",
+      "incoming": "Gọi đến",
+      "filter": {
+        "label": "Bộ lọc",
+        "searchBy": "Tìm theo {{field}}"
+      },
+      "detail": "Chi tiết"
+    }
+  },
+  "knowledgeBase": {
+    "title": "Cơ sở tri thức",
+    "topicTable": {
+      "total": "Tất cả bản ghi",
+      "addNew": "Tạo mới chủ đề",
+      "filter": {
+        "tag": "Thẻ",
+        "priority": "Priority",
+        "datePickerRangePlaceholder": "Chọn ngày"
+      },
+      "optionTags": {
+        "PL1": "Thẻ 1",
+        "PL2": "Thẻ 2",
+        "PL3": "Thẻ 3"
+      },
+      "optionPriorities": {
+        "1": "Thấp",
+        "2": "Trung bình",
+        "3": "Cao"
+      },
+      "columnHeader": {
+        "id": "ID",
+        "tag": "Folder",
+        "type": "Danh mục",
+        "title": "Chủ đề",
+        "createdAt": "Ngày tạo",
+        "updatedAt": "Ngày cập nhật",
+        "priority": "Priority",
+        "btnEdit": "Sửa",
+        "btnView": "Xem",
+        "btnDelete": "Xóa"
+      }
+    },
+    "createTopicModal": {
+      "title": "Tạo mới chủ đề",
+      "form": {
+        "title": "Tên chủ đề",
+        "titlePlaceholder": "Nhập...",
+        "priority": "Priority",
+        "priorityPlaceholder": "Chọn...",
+        "tag": "Thẻ",
+        "detailTopicLabel": "Chi tiết chủ đề",
+        "uploadType": {
+          "manual": "Nhập thủ công",
+          "upload": "Upload file",
+          "link": "Liên kết"
+        },
+        "detailTopicPlaceholder": "Nhập nội dung cho chủ đề"
+      },
+      "uploadFile": {
+        "chooseFileLabel": "Chọn file",
+        "totalFileEmpty": "Trống",
+        "supportFormat": "Định dạng hỗ trợ: .PDF/ .DOCX",
+        "maximumSize": "Kích thước tối đa: 10 MB"
+      },
+      "keywordTitle": "Keywords",
+      "keywordPlaceholder": "Nhập...",
+      "btnAddKeyword": "Thêm",
+      "btnClose": "Hủy",
+      "btnSubmit": "Lưu"
+    },
+    "editTopicModal": {
+      "title": "Chỉnh sửa chủ đề"
+    },
+    "viewTopicModal": {
+      "title": "Xem chủ đề"
+    },
+    "deleteTopicModal": {
+      "title": "Xóa chủ đề",
+      "messConfirm": "Bạn có chắc chắn muốn xóa chủ đề này không?",
+      "btnDelete": "Xóa bỏ",
+      "btnCancel": "Hủy",
+      "titleSuccess": "Thành công",
+      "messSucces": "Xóa chủ đề thành công",
+      "success": "Thay đổi thành công"
+    },
+    "updatePriorityModal": {
+      "title": "Cập nhật Priority",
+      "messConfirm": "Bạn có chắc chắn muốn cập nhật {{priority}} cho {{total}} bản ghi không?",
+      "btnConfirm": "Xác nhận",
+      "btnCancel": "Hủy",
+      "success": "Cập nhật thành công.",
+      "updateSuccess": "Cập nhật mức độ ưu tiên thành công."
+    }
+  },
+  "cmWorking": {
+    "title": "CM Working",
+    "showMore": "Hiển thị thêm",
+    "showLess": "Hiển thị ít hơn",
+    "callStatusModal": {
+      "free": "Đang rảnh",
+      "inCall": "Đang trong cuộc gọi",
+      "finished": "Cuộc gọi đã kết thúc",
+      "endCall": "Kết thúc phiên hỗ trợ"
+    },
+    "callDetailsModal": {
+      "title": "Chi tiết cuộc gọi",
+      "phoneNumber": "Số điện thoại",
+      "callId": "ID cuộc gọi",
+      "startTime": "Bắt đầu lúc"
+    },
+    "botMessage": {
+      "title": "Phát hiện cảm xúc tiêu cực",
+      "message": "Hãy thực hiện xoa dịu khách hàng bằng các từ ngữ phù hợp."
+    },
+    "customerMessage": {
+      "title": "Khách hàng"
+    },
+    "transcription": "Hội thoại",
+    "conversationTab": "Hội thoại trực tiếp",
+    "sentimentTab": "Cảm xúc",
+    "postCallDetails": "Thông tin cuộc gọi",
+    "knowledgeCandidatesModal": {
+      "title": "Dữ liệu thông tin",
+      "noData": "Không có dữ liệu",
+      "searchPlaceholder": "Tìm kiếm từ khóa...",
+      "transcriptLook": "Xem hội thoại",
+      "keywordDetected": "Hệ thống đã phát hiện chủ đề",
+      "sendSupport": "Gửi hỗ trợ",
+      "reload": "Làm mới",
+      "tablist": {
+        "relatedKnowledge": "Knowledge liên quan",
+        "reception": "Reception",
+        "navigation": "Navigation"
+      },
+      "linkPublicTitle": "Link tài liệu",
+      "linkPublicHere": "Tại đây",
+      "errorMessage": {
+        "DOCUMENT_NOT_FOUND": "Không tìm thấy tài liệu '{{docId}}'."
+      }
+    },
+    "knowledgeBaseSheet": {
+      "title": "Nội dung thông tin"
+    },
+    "topicSearch": {
+      "searchTopic": "Tìm kiếm chủ đề",
+      "searching": "Đang tìm kiếm",
+      "searchResults": "Kết quả tìm kiếm"
+    },
+    "summaryModal": {
+      "title": "Tóm tắt cuộc gọi",
+      "createPrompt": "Tạo prompt",
+      "customerDetails": "Thông tin khách hàng",
+      "customerName": "Họ tên",
+      "customerPhone": "SĐT",
+      "callDetails": "Nội dung",
+      "edit": "Chỉnh sửa"
+    },
+    "genAI": {
+      "title": "Hỏi GenAI",
+      "messageLabel": "Nhập câu hỏi"
+    },
+    "summary": {
+      "empty": "Trống",
+      "emptyDescription": "Chọn mẫu Prompt cần tóm tắt\ncho hội thoại.",
+      "selectTemplatePlaceholder": "Chọn mẫu",
+      "selectTemplateLabel": "Tóm tắt theo",
+      "btnSummary": "Tóm tắt",
+      "clickToCopy": "Nhấp để sao chép",
+      "btnEdit": "Chỉnh sửa",
+      "btnSave": "Lưu lại",
+      "btnCopy": "Copy"
+    }
+  },
+  "chat": {
+    "live_chat": "Chat Trực Tiếp",
+    "teams": "Nhóm",
+    "send": "Gửi",
+    "loading": "Đang tải...",
+    "no_friends": "Không có bạn bè nào",
+    "online": "Trực tuyến",
+    "offline": "Ngoại tuyến",
+    "loading_conversation": "Đang tải cuộc trò chuyện...",
+    "start_conversation": "Bắt đầu cuộc trò chuyện với {{name}}",
+    "message_placeholder": "Nhắn tin cho {{name}}...",
+    "consultation_placeholder": "Tư vấn...",
+    "search_messages": "Tìm kiếm tin nhắn...",
+    "loading_previous_messages": "Đang tải tin nhắn trước...",
+    "beginning_of_conversation": "• Đầu cuộc trò chuyện •",
+    "start_chat": "Bắt Đầu Chat",
+    "select_friend_instruction": "Vui lòng chọn một người bạn từ phía bên trái để gửi tin nhắn",
+    "guest": "Khách",
+    "select_friend_placeholder": "Vui lòng chọn một người bạn...",
+    "status": {
+      "online": "Trực tuyến",
+      "offline": "Ngoại tuyến",
+      "away": "Vắng mặt",
+      "busy": "Bận"
+    },
+    "presence": {
+      "statusChanged": "Trạng thái đã thay đổi",
+      "userIsNow": "{{name}} hiện tại {{status}}"
+    },
+    "tooltip": {
+      "userOnline": "{{name}} đang trực tuyến",
+      "userOfflineSince": "{{name}} hoạt động lần cuối {{time}}",
+      "userStatus": "{{name}} đang {{status}}",
+      "availableToChat": "Có thể chat"
+    },
+    "system": {
+      "title": "Hệ thống",
+      "svSupported": "Supervisor đã bắt đầu hỗ trợ Operator sau khi nhận tín hiệu vẫy tay."
+    }
+  },
+  "widget": {
+    "chat": {
+      "title": "Chat",
+      "subTitle": "Trò chuyện với tư vấn viên",
+      "senderPlaceHolder": "Nhập tin nhắn..."
+    }
+  },
+  "dataTable": {
+    "pagination": {
+      "rowPerPageLabel": "Số hàng",
+      "pageLabel": "Trang",
+      "ofLabel": "trên",
+      "ofRow": " trên",
+      "rowSelected": "dòng đã được chọn."
+    }
+  },
+  "success": "Thành công",
+  "user": {
+    "title": "Quản lý người dùng",
+    "searchByName": "Tìm theo tên...",
+    "fullName": "Họ và tên",
+    "email": "Email",
+    "userName": "Tên đăng nhập",
+    "role": "Vai trò",
+    "status": "Trạng thái",
+    "action": "Thao tác",
+    "addUser": "Thêm người dùng",
+    "refId": "Mã số agent",
+    "group": "Nhóm",
+    "btnEdit": "Chỉnh sửa",
+    "search": "Tìm kiếm...",
+    "refreshStatus": "Refresh trạng thái",
+    "checking": "Đang kiểm tra...",
+    "exportUserLoggings": "Xuất danh sách nhật lý sử dụng",
+    "tooltipExport": "Bạn có thể tải xuống tối đa 3000 mục dữ liệu từ 30 ngày qua.",
+    "validationResult": {
+      "checkComplete": "Kiểm tra trạng thái users hoàn tất",
+      "error": "Có lỗi xảy ra khi kiểm tra trạng thái users",
+      "noUsers": "Không có user nào để kiểm tra",
+      "noValidEmails": "Không có email hợp lệ để kiểm tra",
+      "tooltipText": "Kiểm tra trạng thái của {{count}} users thông qua API validate-users-bulk"
+    },
+    "roleManagement": {
+      "title": "Quản lý phân quyền",
+      "roleName": "Tên quyền",
+      "description": "Mô tả",
+      "addRole": "Tạo quyền",
+      "editRole": "Sửa quyền",
+      "deleteRoleTitle": "Xóa quyền hạn",
+      "updateRoleTitle": "Sửa thông tin quyền hạn",
+      "permission": "Quyền hạn",
+      "selectPermission": "Chọn quyền hạn",
+      "deleteRoleWarning": "Bạn có chắc chắn muốn xóa quyền",
+      "editSuccess": "Chỉnh sửa thành công",
+      "errorMessage": {
+        "required": "Cần phải có quyền."
+      }
+    },
+    "errors": {
+      "AGENT_CANNOT_IN_MULTIPLE_GROUPS": "Agent không thể thuộc nhiều nhóm",
+      "QA_CANNOT_IN_ANY_GROUP": "QA/Head/Admin không thể chọn nhóm",
+      "ONLY_SV_OR_CM_CAN_IN_GROUP": "Chỉ SV hoặc CM mới có thể chọn nhóm"
+    },
+    "modal": {
+      "addTitle": "Thêm người dùng",
+      "updateTitle": "Chỉnh sửa thông tin",
+      "deleteTitle": "Xóa người dùng",
+      "role": "Vai trò",
+      "group": "Nhóm",
+      "selectGroup": "Chọn nhóm",
+      "refId": "Mã số agent",
+      "selectRole": "Chọn vai trò",
+      "deleteUserWarning": "Bạn có chắc chắn muốn xóa người dùng",
+      "refIdInvalid": "Vui lòng nhập mã số agent phải trùng khớp với email đăng nhập.",
+      "messageSuccess": "Sửa thông tin thành công"
+    },
+    "logging": {
+      "title": "Nhật ký hoạt động",
+      "table": {
+        "createdAt": "Ngày tạo",
+        "updater": "Người thực hiện",
+        "role": "Vai trò",
+        "type": "Loại",
+        "action": "Hành động",
+        "description": "Mô tả"
+      },
+      "filter": {
+        "description": "Tìm kiếm theo mô tả",
+        "type": "Loại",
+        "role": "Vai trò"
+      },
+      "authentication": "Authentication",
+      "authorization": "Authorization"
+    }
+  },
+  "userGroup": {
+    "title": "Danh sách nhóm người dùng",
+    "name": "Tên nhóm",
+    "code": "Mã nhóm",
+    "status": "Trạng thái",
+    "leader": "Thành viên (SV)",
+    "member": "Thành viên (Agent)",
+    "actions": "Thao tác",
+    "btnAdd": "Thêm nhóm người dùng",
+    "btnEdit": "Chỉnh sửa",
+    "btnDelete": "Xóa",
+    "statusCode": {
+      "active": "Hoạt động",
+      "inactive": "Không hoạt động"
+    },
+    "createModal": {
+      "title": "Thêm nhóm người dùng",
+      "messageSuccess": "Thêm nhóm người dùng thành công",
+      "messageErrorMember": "Người dùng {{user-name}} đã thuộc nhóm khác",
+      "messageErrorGroupNameExists": "Tên nhóm đã tồn tại",
+      "placeholderLeader": "Chọn SV",
+      "placeholderAgent": "Chọn tư vấn viên",
+      "placeholderName": "Nhập tên nhóm",
+      "placeholderCode": "Nhập mã nhóm",
+      "requiredName": "Tên nhóm là bắt buộc"
+    },
+    "editModal": {
+      "title": "Chỉnh sửa nhóm người dùng",
+      "messageSuccess": "Chỉnh sửa nhóm người dùng thành công"
+    },
+    "deleteModal": {
+      "title": "Xóa nhóm người dùng",
+      "messageConfirm": "Bạn có chắc chắn muốn xóa nhóm người dùng <strong>{{group}}</strong> không? Sau khi xóa sẽ không revert lại được.",
+      "messageSuccess": "Đã xóa thành công"
+    }
+  },
+  "recording": {
+    "pageTitle": "Giả lập cuộc gọi",
+    "startRecording": "Bắt đầu cuộc gọi",
+    "stopRecording": "Dừng cuộc gọi",
+    "recordingObject": "Đối tượng cuộc gọi",
+    "recordingLang": "Ngôn ngữ cuộc gọi",
+    "gotoCallDetail": "Chi tiết cuộc gọi"
+  },
+  "permission": {
+    "title": "Permission",
+    "role": "Role",
+    "permission": "Permission",
+    "permissions": "Permissions",
+    "action": "Action",
+    "addPermission": "Add Permission",
+    "addRole": "Add Role",
+    "editRole": "Edit Role",
+    "deleteRole": "Delete Role",
+    "editPermission": "Edit Permission",
+    "deletePermission": "Delete Permission"
+  },
+  "common": {
+    "send": "Gửi",
+    "agent": "Tư vấn viên (bạn)",
+    "deleteSuccess": "Xóa thành công",
+    "deleteCompleted": "Thành công",
+    "addSuccess": "Thành công",
+    "addCompleted": "Thành công",
+    "updateSuccess": "Cập nhật thành công",
+    "updateCompleted": "Thành công",
+    "saveSuccess": "Thành công",
+    "activeSuccess": "Thành công",
+    "inactiveSuccess": "Thành công",
+    "duplicateError": "Lỗi",
+    "success": "Thành công",
+    "error": "Lỗi",
+    "close": "Đóng",
+    "back": "Quay lại",
+    "cancel": "Hủy",
+    "save": "Lưu",
+    "create": "Tạo mới",
+    "update": "Cập nhật",
+    "delete": "Xóa",
+    "notFound": "Không tìm thấy",
+    "priority": {
+      "high": "Cao",
+      "medium": "Trung bình",
+      "low": "Thấp"
+    },
+    "tag": {
+      "open": "Open",
+      "stop": "Stopping",
+      "payment": "Payment",
+      "accident": "Accident"
+    },
+    "customer": "Khách hàng",
+    "open": "Mở",
+    "stop": "Dừng",
+    "payment": "Thanh toán",
+    "accident": "Sự cố",
+    "noData": "Không có dữ liệu",
+    "copy": "Sao chép",
+    "select_prompt": "Chọn Prompt...",
+    "warning": "Cảnh báo",
+    "warningFrom": "Cảnh báo từ {{agentName}}",
+    "channel": "Kênh",
+    "content": "Nội dung",
+    "information": "Thông tin",
+    "inbound": "Cuộc gọi đến",
+    "outbound": "Cuộc gọi đi",
+    "sessionExpired": "Phiên đăng nhập của bạn đã hết hạn.",
+    "accessDenied": "Bạn không được phép truy cập trang này.",
+    "accessDeniedDescription": "Vui lòng đăng nhập lại.",
+    "agentAccessLimited": "Hệ thống vượt quá số lượng người truy cập đồng thời",
+    "contactAdmin": "Vui lòng liên hệ với quản trị viên hệ thống của bạn.",
+    "all": "Tất cả",
+    "fieldRequired": "Trường bắt buộc",
+    "status": "Trạng thái",
+    "group": "Nhóm",
+    "raiseHand": "Giơ tay",
+    "requestSupport": "Yêu cầu hỗ trợ từ {{agentName}}",
+    "gender": {
+      "male": "Nam",
+      "female": "Nữ",
+      "other": "Khác"
+    },
+    "emotion": {
+      "emotionLabel": {
+        "positive": "Tích cực ",
+        "neutral": "Bình thường ",
+        "negative": "Tiêu cực "
+      },
+      "emotionTrend": {
+        "up": "tăng",
+        "down": "giảm",
+        "sideway": "duy trì"
+      }
+    },
+    "copySuccessTitle": "Sao chép thành công",
+    "copySuccessMessage": "Đã sao chép vào bộ nhớ tạm",
+    "copyErrorTitle": "Sao chép thất bại",
+    "pleaseTryAgain": "Vui lòng thử lại sau",
+    "add": "Thêm",
+    "datePickerRangePlaceholder": "Chọn ngày (yyyy/mm/dd - yyyy/mm/dd)",
+    "clear": "Xoá tất cả",
+    "reset": "Reset",
+    "clearFilter": "Xoá bộ lọc",
+    "ascent": "Tăng dần",
+    "descent": "Giảm dần",
+    "hide": "Ẩn",
+    "noInfo": "Không có thông tin"
+  },
+  "genesys": {
+    "status": {
+      "all": "Tất cả",
+      "available": "Available",
+      "away": "Away",
+      "busy": "Busy",
+      "offline": "Offline",
+      "break": "Break",
+      "meal": "Meal",
+      "meeting": "Meeting",
+      "training": "Training",
+      "idle": "Idle",
+      "interacting": "Interacting",
+      "communicating": "Communicating",
+      "notResponding": "Not Responding",
+      "afterCallWork": "After Call Work",
+      "hold": "On Hold",
+      "outOfOffice": "Absent"
+    }
+  },
+  "notification": {
+    "title": "Thông báo",
+    "titleManual": "Thông báo",
+    "titleAuto": "Cảnh báo",
+    "noNotification": "Không có thông báo nào",
+    "pleaseTryAgain": "Vui lòng thử lại sau",
+    "viewAllActivity": "Xem tất cả hoạt động",
+    "markAllAsRead": "Đánh dấu đọc tất cả",
+    "showMore": "Xem thêm",
+    "showLess": "Ẩn bớt",
+    "warningTitleFirst": "Cuộc gọi của",
+    "warningTitleLast": "có cảnh báo mới."
+  },
+  "configPage": {
+    "title": "Cấu hình "
+  },
+  "menuConfigTab": {
+    "Emotion": "Cảm xúc",
+    "Length": "Độ dài cuộc gọi",
+    "Keywords": "Từ khóa",
+    "Holdcall": "Giữ máy",
+    "ConcurrentAccess": "Truy cập đồng thời"
+  },
+  "emotionTab": {
+    "title": "Cảm xúc",
+    "description": "Đây là ngưỡng hiển thị cảnh báo về cảm xúc",
+    "thresholdLabel": "Ngưỡng",
+    "thresholdPlaceholder": "Vui lòng nhập ngưỡng cảm xúc",
+    "thresholdDescription": "Đây là ngưỡng hiển thị cảnh báo về cảm xúc (Đơn vị: %).",
+    "saveSuccess": "Cập nhật thành công",
+    "errorMessage": {
+      "min": "Cảm xúc phải lớn hơn 0",
+      "max": "Cảm xúc phải nhỏ hơn hoặc bằng 100"
+    }
+  },
+  "lengthTab": {
+    "title": "Thời gian",
+    "description": "Cấu hình các giá trị tối đa liên quan đến cảnh báo và hiển thị cảnh báo.",
+    "lengthLabel": "Thời lượng cuộc gọi tối đa cho mỗi lần gọi",
+    "inputPlaceholder": "Vui lòng nhập ngưỡng thời gian.",
+    "lengthDescription": "Thời lượng tối đa cho mỗi cuộc gọi (đơn vị: giây). Nếu vượt ngưỡng thời gian này, hệ thống sẽ gửi cảnh báo đến Supervisor/CM.",
+    "idleTimeLabel": "Thời gian chờ nhận cuộc gọi tối đa/lần",
+    "idleTimeDescription": "Thời gian từ khi operator chuyển sang trạng thái “nhàn rỗi (Idle)” cho đến khi chuyển sang trạng thái khác (đơn vị: giây). Nếu vượt quá ngưỡng thời gian này, hệ thống sẽ gửi cảnh báo đến Supervisor/CM.",
+    "notiDisplayTimeLabel": "Thời gian tối đa mà hệ thống hiển thị 1 cảnh báo",
+    "notiDisplayTimeDescription": "Thời gian tối đa hiển thị pop-up trên màn hình Supervisor (Đơn vị: giây).",
+    "saveSuccess": "Cập nhật thành công",
+    "errorMessage": "Vui lòng nhập số nguyên (từ 1 đến n)"
+  },
+  "concurrentAccessTab": {
+    "title": "Truy cập đồng thời",
+    "description": "Số lượng cho phép người dùng truy cập cùng một thời điểm",
+    "concurrentLabel": "Số người",
+    "concurrentPlaceholder": "Số người",
+    "concurrentDescription": "Đây là ngưỡng chỉ áp dụng với người dùng có vai trò là Agent.",
+    "saveSuccess": "Cập nhật thành công"
+  },
+  "keywordsTab": {
+    "title": "Từ khóa",
+    "description": "Với cài đặt từ khóa này, nếu phát hiện từ khóa trong khi gọi, hệ thống sẽ làm nổi bật từ khóa và gửi cảnh báo đến SV và Điện thoại viên.",
+    "keywordLabel": "Từ khóa",
+    "searchPlaceholder": "Tìm kiếm từ khoá",
+    "btnAdd": "Thêm",
+    "saveSuccess": "Cập nhật thành công",
+    "addSuccess": "Thêm từ khóa mới thành công",
+    "updateSuccess": "Cập nhật từ khóa thành công",
+    "type": {
+      "agent": "Tư vấn viên",
+      "customer": "Khách hàng",
+      "both": "Cả hai"
+    },
+    "color": "Màu",
+    "speaker": "Kênh nói",
+    "table": {
+      "text": "Từ khóa",
+      "color": "Màu",
+      "speaker": "Kênh nói",
+      "triggerThreshold": "Số lần",
+      "createdAt": "Ngày tạo",
+      "updatedAt": "Cập nhật",
+      "action": "Hành động"
+    },
+    "dialog": {
+      "common": {
+        "selectSpeaker": "Chọn người nói",
+        "keyword": "Từ khoá",
+        "keywordPlaceholder": "Nhập từ khóa",
+        "add": "Thêm",
+        "numberOfKeyword": "Số lần xuất hiện",
+        "highlight": "Tô sáng từ khóa",
+        "selectColor": "Chọn từ khóa",
+        "textErrorMessage": "Vui lòng nhập một hoặc nhiều từ khóa.",
+        "thresholdErrorMessage": "Chọn số lần",
+        "colorErrorMessage": "Chọn màu nếu bật tô sáng"
+      },
+      "create": {
+        "title": "Tạo mới từ khóa",
+        "createSuccessTitle": "Thêm thành công",
+        "createSuccessDescription": "Từ khóa đã được thêm thành công.",
+        "createErrorTitle": "Thêm thất bại",
+        "createErrorDescription": "Đã xảy ra lỗi khi thêm từ khóa. Vui lòng thử lại.",
+        "duplicateKeyword": "Không thể thêm từ khóa trùng lặp"
+      },
+      "update": {
+        "title": "Chỉnh sửa từ khóa"
+      },
+      "delete": {
+        "title": "Xác nhận xóa từ khóa",
+        "description": "Bạn có chắc muốn xóa từ khóa “{{keyword}}” không?<br> Thao tác này không thể hoàn tác."
+      },
+      "multipleDelete": {
+        "title": "Xác nhận xóa nhiều từ khóa",
+        "description": "Bạn có chắc chắn muốn xóa {{quantity}} từ khóa đã chọn không?<br>Hành động này không thể hoàn tác.",
+        "deleteSuccessTitle": "Xóa thành công",
+        "deleteSuccessDescription": "Từ khóa đã được xóa thành công.",
+        "deleteErrorTitle": "Xóa thất bại",
+        "deleteErrorDescription": "Đã xảy ra lỗi khi xóa từ khóa. Vui lòng thử lại."
+      },
+      "duplicateKeyword": {
+        "validKeywordMessage": "Từ khóa đã tồn tại",
+        "validKeywordMessageDescription": "Hệ thống phát hiện từ khóa đã tồn tại trong danh sách từ khóa cảnh báo",
+        "back": "Quay lại",
+        "cancel": "Hủy",
+        "confirmAndReplace": "Xác nhận & thay thế"
+      }
+    }
+  },
+  "holdCallTab": {
+    "title": "Giữ máy",
+    "description": "Đặt ngưỡng giữ cuộc gọi. Nếu vượt quá ngưỡng này, hệ thống sẽ gửi cảnh báo tới SV và Điện thoại viên.",
+    "maxHoldCountLabel": "Số lần giữ máy tối đa",
+    "maxHoldCountPlaceholder": "Nhập số lần giữ máy tối đa",
+    "maxHoldCountDescription": "Số lần tư vấn viên giữ máy tối đa cho mỗi cuộc gọi.",
+    "maxHoldDurationLabel": "Thời gian giữ máy tối đa",
+    "maxHoldDurationPlaceholder": "Nhập thời gian giữ máy tối đa (Đơn vị: giây)",
+    "maxHoldDurationDescription": "Thời gian tối đa cho mỗi lần giữ máy (Đơn vị: giây).",
+    "maxTotalHoldDurationLabel": "Tổng thời gian giữ máy tối đa",
+    "maxTotalHoldDurationPlaceholder": "Nhập tổng thời gian giữ máy tối đa (Đơn vị: giây)",
+    "maxTotalHoldDurationDescription": "Tổng thời gian giữ máy tối đa cho mỗi cuộc gọi (Đơn vị: giây).",
+    "saveSuccess": "Cập nhật thành công"
+  },
+  "notificationTable": {
+    "title": "Thông báo",
+    "btnAdd": "Thêm mới thông báo",
+    "column": {
+      "stt": "STT",
+      "title": "Tiêu đề",
+      "message": "Nội dung",
+      "recipient": "Người nhận",
+      "action": "Hành động",
+      "createdAt": "Ngày tạo",
+      "updatedAt": "Ngày cập nhật",
+      "searchPlaceholder": "Tìm theo tiêu đề..."
+    }
+  },
+  "createNotificationModal": {
+    "title": "Thêm mới thông báo",
+    "form": {
+      "titleLabel": "Tiêu đề",
+      "titlePlaceholder": "Nhập tiêu đề...",
+      "messageLabel": "Nội dung",
+      "messagePlaceholder": "Nhập nội dung...",
+      "recipientsLabel": "Người nhận",
+      "recipientField": {
+        "all": "Tất cả",
+        "allDescription": "Tất cả người dùng có trong nhóm mà bạn quản lý.",
+        "group": "Nhóm",
+        "groupDescription": "Các thành viên trong nhóm được chọn.",
+        "allUsers": "Tất cả người dùng",
+        "allUsersDescription": "Tất cả người dùng có trong hệ thống.",
+        "selectGroup": "Chọn nhóm"
+      },
+      "recipientsAll": "Tất cả",
+      "recipientsAllDes": "Tất cả mọi người đều nhận được thông báo này.",
+      "validRecipientGroupMessage": "Chưa chọn nhóm người nhận"
+    },
+    "required": "Trường bắt buộc",
+    "requiredMessage": "Trường bắt buộc",
+    "success": "Thêm mới thông báo thành công",
+    "notFound": "Không tìm thấy nhóm nào"
+  },
+  "editNotificationModal": {
+    "title": "Chỉnh sửa thông báo",
+    "success": "Chỉnh sửa thông báo thành công"
+  },
+  "deleteNotificationModal": {
+    "title": "Xóa thông báo",
+    "xác nhận": "Bạn có chắc chắn muốn xóa thông báo {{title}} không? <br>Không thể hoàn tác hành động này. ",
+    "success": "Xóa thành công",
+    "deleteSuccess": "Xóa thành công",
+    "btnCancel": "Hủy",
+    "btnDelete": "Xóa"
+  },
+  "prompt": {
+    "default": "Mặc định",
+    "one": "Tóm tắt chung",
+    "two": "Tóm tắt cảm xúc ",
+    "three": "Thông tin khách hàng"
+  },
+  "dashboard": {
+    "title": "Trang chủ",
+    "report": "Báo cáo"
+  },
+  "noRoles": "Bạn không có quyền nào, vui lòng liên hệ quản trị viên",
+  "callHistory": {
+    "title": "Lịch sử cuộc gọi",
+    "callHistoryTable": {
+      "columnHeader": {
+        "time": "Thời gian bắt đầu",
+        "duration": "Thời lượng cuộc gọi",
+        "holdDuration": "Thời lượng giữ máy",
+        "ucid": "Call ID",
+        "agentName": "Tổng đài viên",
+        "extension": "Thiết bị",
+        "docId": "Doc ID",
+        "group": "Nhóm",
+        "direction": "Hướng cuộc gọi",
+        "phone": "Số điện thoại",
+        "checkList": "AI Checklist",
+        "customerSentiment": "Cảm xúc KH",
+        "violation": "Vi phạm",
+        "goodSignal": "Tín hiệu tốt",
+        "notice": "Lưu ý",
+        "tag": "Nhãn",
+        "action": "Hành động",
+        "summary": "Tóm tắt ý chính",
+        "btnDetail": "Chi tiết"
+      },
+      "totalCall": "Tất cả cuộc gọi",
+      "inbound": "Gọi đến",
+      "outbound": "Gọi đi",
+      "searchByUCID": "Tìm kiếm theo UCID",
+      "searchByPhone": "Tìm kiếm số điện thoại",
+      "searchByAgent": "Tìm kiếm Tư vấn viên",
+      "exportCalls": "Xuất danh sách cuộc gọi",
+      "tooltipExport": "Xuất tối đa 1000 cuộc gọi (tự động cắt nếu vượt quá)",
+      "columnHidden": {
+        "title": "Hiển thị",
+        "all": "Hiển thị tất cả",
+        "start": "Thời gian bắt đầu",
+        "duration": "Thời lượng cuộc gọi",
+        "holdDuration": "Thời lượng giữ máy",
+        "id": "Call ID",
+        "agent": "Tổng đài viên",
+        "extension": "Thiết bị",
+        "docId": "Doc ID",
+        "group": "Nhóm",
+        "type": "Hướng cuộc gọi",
+        "phone": "Số điện thoại",
+        "checkList": "AI Checklist",
+        "sentiment": "Cảm xúc KH",
+        "violation": "Vi phạm",
+        "goodSignal": "Tín hiệu tốt",
+        "notice": "Lưu ý",
+        "tag": "Nhãn",
+        "actions": "Hành động"
+      },
+      "tag": {
+        "placeholder": "Tìm kiếm thẻ...",
+        "option": "lựa chọn"
+      },
+      "filter": {
+        "resetFilter": "Reset bộ lọc",
+        "timePeriod": "Khoảng thời gian",
+        "group": "Chọn một nhóm",
+        "from": "Từ lúc",
+        "to": "Đến lúc",
+        "tag": "Nhãn dán",
+        "clear": "Bỏ chọn tất cả",
+        "apply": "Áp dụng",
+        "btnCancel": "Huỷ"
+      }
+    }
+  },
+  "callHistoryDetail": {
+    "title": "Chi tiết cuộc gọi",
+    "agent": "Agent",
+    "silence": "Khoảng lặng",
+    "customer": "Khách hàng",
+    "agentId": "ID",
+    "callInfo": {
+      "title": "Thông tin cuộc gọi",
+      "id": "ID cuộc gọi",
+      "startTime": "Thời gian bắt đầu",
+      "duration": "Thời lượng",
+      "phoneNumber": "Số điện thoại",
+      "direction": "Hướng cuộc gọi",
+      "gender": "Giới tính khách hàng",
+      "holdTimeQuantity": "Số lần đã giữ máy",
+      "holdTimeTotal": "Tổng thời gian",
+      "emotionTrend": "Xu hướng cảm xúc KH"
+    },
+    "playSpeed": "Tốc độ phát",
+    "copy": "Copy",
+    "summaryTemplatePlaceholder": "Chọn mẫu tóm tắt",
+    "transcription": "Transcription",
+    "callDetail": "Chi tiết cuộc gọi",
+    "searchCallDetailPlaceholder": "Tìm kiếm nội dung thoại",
+    "undetermined": "Chưa xác định",
+    "callSummary": {
+      "title": "Tóm tắt cuộc gọi",
+      "empty": "Trống",
+      "summary": "Tóm tắt",
+      "history": "Lịch sử",
+      "summaryDescription": "Click Tóm tắt cho cuộc gọi",
+      "emptySummary": "Không có mẫu tóm tắt",
+      "templateSelecting": "Đang chọn",
+      "btnCopy": "Sao chép",
+      "btnEdit": "Chỉnh sửa",
+      "btnSave": "Lưu",
+      "btnReportError": "Báo lỗi",
+      "historyEmpty": "Chưa có lịch sử nào...",
+      "historyActionCreate": "Đã tóm tắt bằng mẫu: {{template_name}}",
+      "historyActionEdit": "Đã chỉnh sửa lỗi mẫu: {{template_name}}",
+      "historyActionReportError": "Đã báo cáo lỗi mẫu: {{template_name}}",
+      "editSuccess": "Chỉnh sửa tóm tắt thành công"
+    },
+    "summary": {
+      "title": "Tóm tắt",
+      "createSuccess": "Tạo tóm tắt thành công"
+    },
+    "warningLabel": {
+      "title": "Nhãn cảnh báo",
+      "empty": "Không có nhãn cảnh báo"
+    },
+    "dataInfo": {
+      "title": "Dữ liệu thông tin"
+    },
+    "historyChat": {
+      "title": "Lịch sử live chat"
+    },
+    "tags": {
+      "title": "Nhãn dán",
+      "currentTags": "Nhãn hiện tại",
+      "addTags": "Thêm nhãn",
+      "noTagsAdded": "Chưa có nhãn nào được thêm",
+      "searchPlaceholder": "Tìm kiếm nhãn hiện có...",
+      "availableTags": "Nhãn có sẵn:",
+      "createNewTag": "Tạo nhãn mới",
+      "enterTagName": "Nhập tên nhãn...",
+      "save": "Lưu",
+      "cancel": "Hủy",
+      "tagExists": "Nhãn đã được thêm vào cuộc gọi này",
+      "tagAddedSuccess": "Thêm nhãn thành công",
+      "tagRemovedSuccess": "Xóa nhãn thành công",
+      "createTagFailed": "Tạo nhãn thất bại",
+      "addTagFailed": "Thêm nhãn vào cuộc gọi thất bại",
+      "removeTagFailed": "Xóa nhãn khỏi cuộc gọi thất bại"
+    },
+    "reportErrorSummary": {
+      "title": "Xem lỗi tóm tắt cuộc gọi",
+      "empty": "Không có lỗi nào được báo cáo",
+      "template": "Mẫu",
+      "templateStatus": {
+        "false": "Sai",
+        "true": "Đúng",
+        "notUsed": "Chưa sử dụng"
+      },
+      "groundTruth": "Ground Truth",
+      "aiSummary": "AI tóm tắt"
+    },
+    "reportErrorModal": {
+      "title": "Báo cáo lỗi tóm tắt",
+      "templateName": "Mẫu tóm tắt",
+      "errorTick": "Đánh dấu lỗi",
+      "errorDescription": "Báo lỗi cần đi kèm thông tin ground-truth",
+      "btnReportAndEdit": "Báo cáo và Chỉnh sửa",
+      "createSuccess": "Tạo báo cáo lỗi thành công",
+      "required": "Vui lòng chọn ít nhất 1 mục cần báo lỗi.",
+      "createSuccessTitle": "Hoàn tất báo cáo",
+      "closeReadOnlyModal": "Đóng"
+    },
+    "aiKnowledge": {
+      "title": "AI Knowledge Assist"
+    },
+    "askGenAI": {
+      "title": "Hỏi Gen AI"
+    },
+    "aiChecklist": {
+      "title": "AI Checklist",
+      "total": "Tất cả ({{quantity}})",
+      "mentioned": "Đã đề cập ({{quantity}})",
+      "notMentioned": "Chưa đề cập ({{quantity}})"
+    },
+    "memo": {
+      "dialog": {
+        "title": "Thêm ghi chú",
+        "placeholder": "Nhập ghi chú",
+        "content": "Nội dung",
+        "time": "Thời gian",
+        "error_required": "Nội dung ghi chú không được để trống",
+        "saveNote": "Thêm",
+        "cancelNote": "Hủy",
+        "confirmDelete": "Xác nhận xoá ghi chú",
+        "descriptionDelete": "Bạn có chắc muốn xoá ghi chú này không? Sau khi xoá sẽ không thể khôi phục.",
+        "btnDelete": "Xác nhận xóa"
+      },
+      "addSuccess": "Thêm ghi chú thành công",
+      "updateSuccess": "Cập nhật ghi chú thành công",
+      "deleteSuccess": "Xóa ghi chú thành công"
+    }
+  },
+  "summaryTemplate": {
+    "title": "Mẫu tóm tắt",
+    "total": "Tất cả mẫu tóm tắt",
+    "addNew": "Thêm",
+    "summaryTemplateColumn": {
+      "name": "Mẫu tóm tắt",
+      "nodeGroupName": "Nhóm",
+      "type": "Loại tóm tắt",
+      "node": "Node",
+      "createdAt": "Thời gian tạo",
+      "updatedAt": "Ngày cập nhật",
+      "active": "Kích hoạt",
+      "default": "Mặc định",
+      "action": "Hành động",
+      "searchPlaceholder": "Nhập mẫu tóm tắt",
+      "directionFilter": "Nhóm node",
+      "btnEdit": "Chỉnh sửa",
+      "btnDuplicate": "Tạo bản sao"
+    },
+    "summaryTemplateType": {
+      "MAIN": "Ý chính",
+      "FULL": "Đầy đủ",
+      "BOTH": "Cả 2"
+    },
+    "createModal": {
+      "title": "Thêm mới mẫu tóm tắt",
+      "success": "Thêm mẫu tóm tắt thành công.",
+      "form": {
+        "name": "Tên mẫu",
+        "namePlaceholder": "Nhập tên",
+        "nameRequired": "Bạn cần nhập tên mẫu tóm tắt",
+        "type": "Loại tóm tắt",
+        "nodeGroup": {
+          "label": "Node Group",
+          "placeholder": "Chọn Node Group"
+        },
+        "nodeName": {
+          "label": "Node Name",
+          "selectHint": "Chọn tối đa 5 nodes dưới đây để tạo mẫu tóm tắt theo cấu trúc phù hợp với loại cuộc gọi:",
+          "maxError": "Bạn đã chọn đến giới hạn tối đa 5 nodes cho 1 mẫu tóm tắt",
+          "minError": "Vui lòng chọn ít nhất 1 node để tạo mẫu tóm tắt"
+        },
+        "errors": {
+          "SUMMARY_TEMPLATE_NAME_EXISTS": "Tên mẫu tóm tắt đã tồn tại"
+        }
+      }
+    },
+    "editModal": {
+      "title": "Chỉnh sửa mẫu tóm tắt",
+      "success": "Chỉnh sửa mẫu tóm tắt thành công.",
+      "confirmEdit": "Xác nhận chỉnh sửa tóm tắt",
+      "description": "Bạn có chắc chắn muốn chỉnh sửa nội dung tóm tắt không?"
+    },
+    "duplicateModal": {
+      "title": "Tạo bản sao",
+      "success": "Tạo bản sao thành công.",
+      "submit": "Tạo"
+    },
+    "activeModal": {
+      "activeTitle": "Kích hoạt mẫu tóm tắt",
+      "deactiveTitle": "Vô hiệu hóa mẫu tóm tắt",
+      "activatedSuccess": "Thay đổi thành công.",
+      "deactivatedSuccess": "Thay đổi thành công",
+      "confirmActivate": "Bạn có chắc chắn muốn kích hoạt mẫu tóm tắt này không?",
+      "confirmDeactivate": "Bạn có chắc chắn muốn tắt kích hoạt mẫu tóm tắt này không?",
+      "activate": "Kích hoạt",
+      "deactivate": "Tắt"
+    },
+    "deleteModal": {
+      "title": "Xóa mẫu tóm tắt",
+      "confirm": "Bạn có chắc muốn xóa mẫu tóm tắt “{{name}}” không?<br>Thao tác này không thể hoàn tác.",
+      "success": "Xóa mẫu tóm tắt thành công."
+    }
+  },
+  "settingSeatMap": {
+    "total": "Tất cả layout",
+    "title": "Cấu Hình Bản Đồ Chỗ Ngồi",
+    "table": {
+      "columnHeader": {
+        "name": "Tên layout",
+        "branch": "Căn cứ",
+        "createdAt": "Thời gian tạo",
+        "updatedAt": "Ngày cập nhật",
+        "action": "Hành động",
+        "btnEdit": "Chỉnh sửa",
+        "btnDelete": "Xóa"
+      },
+      "filter": {
+        "searchPlaceholder": "Nhập tên layout",
+        "branchPlaceholder": "Căn cứ: Tất cả"
+      },
+      "addNew": "Tạo layout"
+    },
+    "seatMap": {
+      "layout": {
+        "label": "Tên layout",
+        "placeholder": "Nhập tên layout"
+      },
+      "branch": {
+        "location": {
+          "kanayama": "Kanayama",
+          "nisshin": "Nisshin",
+          "other": "Khác"
+        },
+        "label": "Căn cứ",
+        "labelFilter": "Căn cứ",
+        "placeholder": "Chọn một căn cứ",
+        "notFound": "Không tìm thấy căn cứ nào.",
+        "addNew": "Thêm mới"
+      },
+      "floor": {
+        "label": "Tầng",
+        "placeholder": "Chọn một tầng",
+        "notFound": "Không tìm thấy tầng nào.",
+        "addNew": "Thêm mới"
+      },
+      "editTable": "Chỉnh sửa layout",
+      "createTable": "Tạo layout",
+      "gridLayout": "Grid layout",
+      "action": "Hành động",
+      "null": "Trống",
+      "notUsed": "Chưa sử dụng",
+      "anonymous": "Ẩn danh",
+      "details": "Xem chi tiết",
+      "dialog": {
+        "editSeat": {
+          "title": "Tạo một vị trí",
+          "name": "Ghế",
+          "extension": "Mã điện thoại (Ext)",
+          "placeholderExt": "Nhập mã nhánh máy",
+          "seatId": "Seat ID",
+          "placeholderSeatId": "Nhập Seat ID",
+          "btnCancel": "Hủy",
+          "btnUpdate": "Cập nhật"
+        },
+        "deleteSeat": {
+          "title": "Xóa vị trí",
+          "description": "Bạn có chắc muốn xoá seat của thiết bị <strong>{{seatId}}</strong> không? Thao tác này sẽ xoá toàn bộ thông tin của seat đó.",
+          "btnDelete": "Xóa",
+          "btnCancel": "Hủy",
+          "confirmDelete": "Xác nhận layout",
+          "confirm": "Xác nhận",
+          "descriptionDelete": "Hệ thống phát hiện rằng việc thay đổi lưới sẽ dẫn đến việc xoá <strong>{{number}}</strong> vị trí chỗ ngồi đã được thiết lập.",
+          "influenceScope": "Phạm vi ảnh hưởng"
+        },
+        "deleteSeatMap": {
+          "title": "Xác nhận xoá layout",
+          "description": "Bạn có chắc chắn muốn xóa <strong>{{name}}</strong>. Layout sẽ không thể khôi phục sau khi xoá.",
+          "btnDelete": "Xóa",
+          "btnCancel": "Hủy"
+        },
+        "layoutEdit": {
+          "title": "Chỉnh sửa số hàng và số cột",
+          "description": "Việc chỉnh sửa có thể ảnh hưởng đến các vị trí chỗ ngồi đã được thiết lập trước đó.",
+          "btnCancel": "Hủy",
+          "btnUpdate": "Cập nhật",
+          "requiredMessage": "Vui lòng nhập đầy đủ Seat ID và Mã điện thoại (Ext) cho tất cả các ghế"
+        },
+        "addBranch": {
+          "title": "Thêm chi nhánh mới",
+          "label": "Tên căn cứ",
+          "placeholder": "Nhập tên căn cứ",
+          "btnCancel": "Hủy",
+          "btnAdd": "Thêm"
+        },
+        "addFloor": {
+          "title": "Thêm tầng mới",
+          "label": "Tên tầng",
+          "placeholder": "Nhập tên tầng"
+        }
+      },
+      "errorMessage": {
+        "name": {
+          "required": "Tên layout là trường bắt buộc.",
+          "maxLength": "Tên bố cục chỉ được tối đa {{halfWidth}} ký tự half-width hoặc {{fullWidth}} ký tự full-width."
+        },
+        "branch": {
+          "required": "Tên căn cứ là trường bắt buộc.",
+          "existing": "Tên căn cứ đã tồn tại. Vui lòng nhập tên khác.",
+          "maxLength": "Tên căn cứ tối đa {{halfWidth}} ký tự half-width hoặc {{fullWidth}} ký tự full-width."
+        },
+        "floor": {
+          "required": "Tên tầng là trường bắt buộc.",
+          "existing": "Tên tầng đã tồn tại. Vui lòng nhập tên khác.",
+          "maxLength": "Tên tầng tối đa {{halfWidth}} ký tự half-width hoặc {{fullWidth}} ký tự full-width."
+        },
+        "layout": {
+          "x": "Tọa độ X trên bản đồ phải lớn hơn 0",
+          "y": "Tọa độ Y trên bản đồ phải lớn hơn 0"
+        },
+        "seatId": {
+          "required": "Seat ID là trường bắt buộc.",
+          "existing": "Seat ID đã tồn tại trong layout này. Vui lòng nhập Seat ID khác.",
+          "maxLength": "Seat ID tối đa {{halfWidth}} ký tự (half-width) hoặc {{fullWidth}} ký tự (full-width)."
+        },
+        "extension": {
+          "required": "Mã điện thoại là trường bắt buộc.",
+          "existing": "Mã điện thoại này đã được sử dụng. Vui lòng nhập một mã điện thoại khác.",
+          "maxLength": "Mã nhánh máy tối đa {{halfWidth}} ký tự (half-width).",
+          "allowedHalfWidth": "Chỉ cho phép ký tự có độ rộng bằng một nửa.",
+          "specialCharacters": "Không được có ký tự đặc biệt."
+        }
+      },
+      "btnCancel": "Hủy",
+      "btnAdd": "Tạo",
+      "btnUpdate": "Cập nhật"
+    },
+    "notification": {
+      "notNullSeat": "Không được để trống tên ghế hoặc id.",
+      "createdSuccess": "Layout đã được tạo thành công.",
+      "updatedSuccess": "Cập nhật layout thành công",
+      "deleteSuccess": "Đã xoá layout thành công.",
+      "requiredField": "Bạn không được để trống các trường này."
+    }
+  },
+  "presentSeatManagement": {
+    "location": "Căn cứ",
+    "selectLocation": "Chọn căn cứ",
+    "floor": "Tầng",
+    "prompt": "Hãy chọn một layout để theo dõi."
+  },
+  "errors": {
+    "title": "Lỗi",
+    "somethingWentWrong": "Đã xảy ra lỗi",
+    "USER_GROUP_HAS_USERS": "Không thể xóa nhóm đang có người dùng",
+    "MAX_TOTAL_REQUEST_SUMMARY": "Bạn đã tóm tắt tối đa 3 lần",
+    "SUMMARY_TEMPLATE_ALREADY_EXISTS": "Mẫu tóm tắt đã được sử dụng",
+    "MAX_TOTAL_AI_CHECKLIST": "Hệ thống đã đạt đến số lượng tối đa là 15 mục kích hoạt",
+    "CREATE_LAYOUT_ALREADY_EXIST": "Layout {{branch}}_{{floor}}_{{name}} đã tồn tại. Vui lòng đổi tên layout khác.",
+    "UPDATE_LAYOUT_ALREADY_EXIST": "Layout {{branch}}_{{floor}}_{{name}} đã tồn tại. Vui lòng đổi tên layout khác.",
+    "SEAT_EXTENSION_ALREADY_EXIST": "Mã điện thoại đã tồn tại ở các layout khác. Vui lòng cài đặt mã điện thoại khác.",
+    "AI_GUIDANCE_ALREADY_EXIST": "Bộ thẻ AI Guidance với tên '{{name}}' gán cho nhóm '{{groupName}}' đã tồn tại.",
+    "GROUP_ASSOCIATED_AI_GUIDANCE": "Không thể xóa nhóm vì đang được liên kết với Bộ AI Guidance.",
+    "INTERNAL_SERVER_ERROR": "Cuộc gọi ngắn dưới 3 câu hoặc dưới 40 ký tự nên không thể tóm tắt"
+  },
+  "aiGuidance": {
+    "title": "AI Guidance",
+    "total": "Tất cả",
+    "aiGuidanceColumn": {
+      "name": "Bộ thẻ AI Guidance",
+      "groupName": "Team",
+      "tagQuantity": "Số lượng thẻ",
+      "createdAt": "Thời gian tạo",
+      "updatedAt": "Ngày cập nhật",
+      "active": "Enable",
+      "action": "Hành động",
+      "btnEdit": "Chỉnh sửa",
+      "btnDuplicate": "Tạo bản sao",
+      "btnDelete": "Xóa"
+    },
+    "addNew": "Tạo mới",
+    "searchPlaceholder": "Nhập tên bộ AI Guidance để tìm kiếm",
+    "modalActive": {
+      "activeSpecialPrompt": "Nhóm {{groupName}} hiện đang sử dụng Bộ AI Guidance {{guidanceActivatedName}}. Thao tác này sẽ vô hiệu hoá bộ {{guidanceActivatedName}} và thay thế bằng bộ {{guidanceSelectedName}}",
+      "inactivePrompt": "Bạn có muốn vô hiệu hoá Bộ AI Guidance {{guidanceSelectedName}} đang được gán cho Nhóm {{groupName}}?",
+      "activePrompt": "Bạn có muốn kích hoạt Bộ AI Guidance {{guidanceSelectedName}} cho Nhóm {{groupName}}?",
+      "confirmInactive": "Vô hiệu hóa Bộ AI Guidance",
+      "confirmActive": "Kích hoạt Bộ AI Guidance",
+      "changeAiGuidance": "Kích hoạt Bộ AI Guidance",
+      "btnActive": "Kích hoạt",
+      "btnSubmit": "Đồng ý"
+    },
+    "modalCloseCreateTag": {
+      "title": "Huỷ Tạo",
+      "description": "Bạn có chắc muốn huỷ việc tạo thẻ không? Dữ liệu đang nhập sẽ bị mất vĩnh viễn.",
+      "btnCancel": "Huỷ",
+      "btnSubmit": "Đồng ý"
+    },
+    "modalDelete": {
+      "title": "Xoá AI Guidance",
+      "description": "Bạn có chắc muốn xoá bộ AI Guidance này không? <strong>{{name}}</strong>",
+      "success": "Xoá AI Guidance thành công.",
+      "btnCancel": "Huỷ",
+      "btnDelete": "Xóa"
+    },
+    "modalDuplicate": {
+      "title": "Tạo bản sao"
+    },
+    "modalAlarmUpdate": {
+      "title": "Xác nhận chỉnh sửa bộ AI Guidance đang được kích hoạt",
+      "description": "Bộ AI Guidance này <strong>đang được kích hoạt</strong>. Sau khi chỉnh sửa, Bộ AI Guidance sẽ được lưu với trạng thái chưa kích hoạt.",
+      "btnCancel": "Huỷ",
+      "btnSubmit": "Xác nhận"
+    },
+    "settingAiGuidance": {
+      "title": "Tạo bộ AI Guidance",
+      "editTitle": "Chỉnh sửa bộ thẻ AI Guidance",
+      "name": {
+        "label": "Tên AI Guidance",
+        "placeholder": "Nhập tên"
+      },
+      "team": {
+        "label": "Chọn team",
+        "placeholder": "Chọn một team"
+      },
+      "guidanceTag": {
+        "title": "Thẻ Guidance",
+        "addTag": "Thêm thẻ",
+        "noTag": {
+          "label": "Đang trống",
+          "description": "Chưa có thẻ nào được thêm"
+        },
+        "instruction": "Hướng dẫn"
+      },
+      "createTag": {
+        "title": "Tạo thẻ mới",
+        "editTitle": "Chỉ sửa thẻ",
+        "type": {
+          "label": "Loại thẻ",
+          "placeholder": "Chọn loại thẻ"
+        },
+        "name": {
+          "label": "Tên thẻ",
+          "placeholder": "Nhập tên thẻ"
+        },
+        "signal": {
+          "label": "Loại tín hiệu",
+          "placeholder": "Chọn loại tín hiệu",
+          "keyword": "Từ khoá",
+          "emotion": "Cảm xúc",
+          "type": {
+            "positiveSignal": "Tín hiệu tốt",
+            "violation": "Vi phạm",
+            "notice": "Lưu ý"
+          }
+        },
+        "role": {
+          "customer": "Khách hàng",
+          "agent": "Tư vấn viên"
+        },
+        "emotionCondition": {
+          "condition": "Điều kiện",
+          "emotionScore": "Điểm cảm xúc",
+          "sentimentScore": "Điểm tình cảm"
+        },
+        "keyword": {
+          "label": "Danh sách keyword {{role}} phản ảnh",
+          "description": "Hệ thống sẽ hiển thị AI Guidance khi phát hiện {{role}} phản ánh một trong những từ theo danh sách dưới đây",
+          "placeholder": "Thêm keyword"
+        },
+        "emotion": {
+          "label": "Cảm xúc",
+          "positive": "Tích cực",
+          "negative": "Tiêu cực",
+          "condition": "Điều kiện",
+          "emotionScore": "Điểm cảm xúc",
+          "sentimentScore": "Điểm tình cảm"
+        },
+        "description": {
+          "label": "Nội dung thẻ",
+          "placeholder": "Nhập nội dung tại đây"
+        }
+      },
+      "deleteTag": {
+        "title": "Xóa thẻ AI Guidance",
+        "description": "Bạn có chắc muốn xóa thẻ <strong>{{name}}</strong> không? Thao tác này không thể hoàn tác."
+      },
+      "errorMessage": {
+        "error": "Không thể tạo thẻ",
+        "name": {
+          "required": "Tên bộ thẻ AI Guidance là trường bắt buộc."
+        },
+        "group": {
+          "required": "Team là trường bắt buộc."
+        },
+        "tag": {
+          "name": "Tên thẻ không được để trống.",
+          "type": "Loại thẻ không được để trống.",
+          "signal": "Loại signal không được để trống",
+          "channel": "Kênh phát ngôn không được để trống.",
+          "keyword": {
+            "required": "Bạn cần nhập ít nhất 1 keyword.",
+            "existing": "Kênh nói {{roleText}} đã tồn tại Keyword {{newKeyword}} trong bộ AI Guidance này."
+          },
+          "description": {
+            "required": "Nội dung thẻ không được để trống.",
+            "maxLength": "Nội dung thẻ không được vượt quá {{keyLength}} ký tự."
+          },
+          "goodSignal": "Thẻ tín hiệu tốt chỉ áp dụng với tín hiệu cảm xúc tích cực ở kênh Khách hàng nói",
+          "negative": "Thẻ {{typeText}} chỉ áp dụng với tín hiệu cảm xúc tiêu cực.",
+          "sentimentScore": "Sentiment Score không được để trống.",
+          "notNull": "{{path}} không được để trống.",
+          "emotion": {
+            "required": "Bạn cần phải chọn loại cảm xúc.",
+            "existing": "Thẻ cảm xúc “{{emotionText}}” đã được đăng ký trong kênh phát ngôn “{{roleText}}” của bộ AI Guidance này.",
+            "limited": "Vui lòng nhập số lớn hơn 0 và nhỏ hơn hoặc bằng 1."
+          }
+        }
+      },
+      "btnAdd": "Tạo",
+      "btnUpdate": "Cập nhật",
+      "btnCancel": "Huỷ"
+    },
+    "notification": {
+      "maxCreateTag": "Không thể thêm thẻ. Bộ AI Guidance này đã đạt giới hạn tối đa 10 thẻ.",
+      "createSuccess": "Bộ AI Guidance đã được tạo thành công",
+      "createTagSuccess": "Thẻ AI Guidance được tạo thành công.",
+      "updateSuccess": "Bộ AI Guidance đã được cập nhật thành công",
+      "activeSuccess": "Kích hoạt AI Guidance thành công"
+    }
+  },
+  "aiChecklist": {
+    "title": "AI Checklist",
+    "table": {
+      "columnHeader": {
+        "name": "AI Checklist",
+        "createdAt": "Ngày giờ tạo",
+        "updatedAt": "Ngày cập nhật",
+        "active": "Kích hoạt",
+        "action": "Hành động"
+      },
+      "total": "Tất cả",
+      "inbound": "Gọi đến",
+      "outbound": "Gọi đi",
+      "addNew": "Tạo mới checklist",
+      "searchPlaceholder": "Nhập để tìm kiếm"
+    },
+    "type": {
+      "static": "Tĩnh",
+      "dynamic": "Động"
+    },
+    "addNew": "Thêm",
+    "createModal": {
+      "title": "AI Checklist - Thêm mục mới",
+      "form": {
+        "name": "Tên bộ AI Checklist",
+        "nameInputPlaceholder": "Nhập",
+        "direction": "Hướng cuộc gọi",
+        "type": "Loại",
+        "method": "Điều kiện tìm kiếm",
+        "descriptionMethodOR": "Nếu phát ngôn bất kỳ từ khóa nào trong danh sách này, điều kiện được thỏa mãn",
+        "descriptionMethodAND": "Tất cả từ khóa phải được phát ngôn thì mới thoả mãn điều kiện",
+        "keywords": "Từ khóa",
+        "keywordInputPlaceholder": "Nhập từ khóa để thêm"
+      },
+      "enter": "enter",
+      "messageSuccess": "Tạo mới AI Checklist thành công"
+    },
+    "editModal": {
+      "title": "AI Checklist - Chỉnh sửa",
+      "messageSuccess": "Chỉnh sửa AI Checklist thành công"
+    },
+    "deleteModal": {
+      "title": "Xóa AI Checklist",
+      "confirm": "Bạn có chắc chắn muốn xóa AI Checklist này không? ",
+      "success": "Xóa thành công",
+      "btnCancel": "Hủy",
+      "btnDelete": "Xóa"
+    },
+    "activeModal": {
+      "title": "Kích hoạt AI Checklist",
+      "titleActive": "Xác nhận kích hoạt AI checklist",
+      "titleInactive": "Xác nhận tắt AI checklist",
+      "offActive": "Tắt",
+      "onActive": "Bật",
+      "messageConfirmActivate": "Bạn có chắc muốn kích hoạt AI Checklist {{name}} không?",
+      "messageConfirmInactivate": "Bạn có chắc muốn vô hiệu hóa AI Checklist {{name}} không?",
+      "messageSuccessActivate": "AI Checklist đã được kích hoạt thành công.",
+      "messageSuccessInactivate": "AI Checklist đã được vô hiệu hóa thành công.",
+      "messageSuccess": "Thay đổi thành công.",
+      "messageEnableMax": "Hệ thống đã đạt ngưỡng tối đa 15 bản ghi"
+    },
+    "errorMessage": {
+      "required": "Tên danh sách kiểm tra AI là bắt buộc.",
+      "keyword": {
+        "required": "Vui lòng nhập một hoặc nhiều từ khóa.",
+        "duplicate": "Không thể thêm từ khoá trùng lặp."
+      }
+    }
+  },
+  "silentMonitoring": {
+    "title": "Giám sát trực tiếp",
+    "tab": {
+      "summary": "Tóm tắt",
+      "info": "Thông tin cuộc gọi",
+      "conversation": "Hội thoại trực tiếp",
+      "genAI": "GenAI"
+    },
+    "infoAgent": {
+      "duration": "Thời gian",
+      "emotionCustomer": "Cảm xúc KH"
+    },
+    "warningLabel": {
+      "title": "Nhãn cảnh báo"
+    },
+    "infoCall": {
+      "agentId": "Agent ID",
+      "callId": "Call ID",
+      "startTime": "Bắt đầu lúc",
+      "holdingDuration": "Thời gian giữ máy hiện tại",
+      "holdCount": "Số lần đã giữ máy",
+      "holdDuration": "tổng thời gian",
+      "holdCountUnit": "",
+      "holdDurationUnit": "s"
+    },
+    "aiGuidance": {
+      "title": "AI Guidance",
+      "all": "Tất cả"
+    },
+    "aiKnowledge": {
+      "title": "AI Knowledge Assist",
+      "systemDetectLabel": "Hệ thống phát hiện chủ đề"
+    },
+    "endCall": {
+      "title": "Cuộc gọi đã kết thúc",
+      "backToAgentManagement": "Tiếp tục theo dõi Agent"
+    }
+  },
+  "alertList": {
+    "description": {
+      "keyword-highlight": {
+        "customer": "Xuất hiện từ khoá cảnh báo - Khách hàng",
+        "agent": "Xuất hiện từ khoá cảnh báo - Điện thoại viên"
+      },
+      "emotion-negative-customer": "Khách hàng tiêu cực",
+      "max-hold-duration": "Vượt quá thời gian giữ máy",
+      "max-hold-duration-call": "Vuợt quá tổng thời gian giữ máy",
+      "max-hold-count-call": "Vượt quá số lần giữ máy",
+      "max-duration-call": "Cuộc gọi quá dài",
+      "raise-hand": "Agent đã giơ tay",
+      "live-chat": "Có tin nhắn mới",
+      "max-idle-time": "Vượt quá thời gian chờ (Idle)"
+    }
+  },
+  "alertToastMessage": {
+    "title": "Cuộc gọi của {{fullName}} cần được chú ý",
+    "titleChat": "Bạn đã có tin nhắn mới",
+    "newCallin": "Bạn có cuộc gọi mới",
+    "newCallout": "Cuộc gọi đã được kết nối",
+    "viewCallDetail": "Xem chi tiết cuộc gọi",
+    "warningLabel": {
+      "warning": "Cảnh báo",
+      "caution": "Chú ý",
+      "action-required": "Cần xử lý"
+    },
+    "description": {
+      "keyword-highlight": "Xuất hiện từ khoá cảnh báo",
+      "emotion-negative-customer": "Khách hàng tiêu cực",
+      "max-hold-duration": "Vượt quá thời gian giữ máy",
+      "max-hold-duration-call": "Vuợt quá tổng thời gian giữ máy",
+      "max-hold-count-call": "Vượt quá số lần giữ máy",
+      "max-duration-call": "Cuộc gọi quá dài",
+      "raise-hand": "Agent đã giơ tay",
+      "live-chat": "Có tin nhắn mới",
+      "max-idle-time": "Vượt quá thời gian chờ (Idle)"
+    }
+  },
+  "settingHeader": {
+    "title": "Cài đặt",
+    "description": "Tùy chọn cài đặt hiển thị nhanh",
+    "alertPopupToggle": {
+      "label": "Hiển thị cảnh báo",
+      "description": "Bạn có thể bật hoặc tắt hiển thị tất cả các cảnh báo popup đỏ"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+export { CallHistoryDetailView } from "./ui/CallHistoryDetailView";

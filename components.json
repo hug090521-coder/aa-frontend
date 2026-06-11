@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "new-york",
+  "rsc": false,
+  "tsx": true,
+  "tailwind": {
+    "config": "tailwind.config.cjs",
+    "css": "src/assets/styles/tailwind/index.css",
+    "baseColor": "gray",
+    "cssVariables": false,
+    "prefix": ""
+  },
+  "aliases": {
+    "components": "@/components",
+    "utils": "@/lib/utils",
+    "shadcn": "@/components/shadcn",
+    "lib": "@/lib",
+    "hooks": "@/hooks",
+    "ui": "src/components/shadcn"
+  },
+  "iconLibrary": "lucide"
+}

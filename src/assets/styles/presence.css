@@ -1,0 +1,50 @@
+/* Presence status animations */
+@keyframes statusPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes statusGlow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(34, 197, 94, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 15px rgba(34, 197, 94, 0.8);
+  }
+}
+
+/* Online status animations */
+.status-online {
+  animation: statusPulse 2s ease-in-out infinite;
+}
+
+.status-online:hover {
+  animation: statusGlow 1s ease-in-out infinite;
+}
+
+/* Status change animation */
+.status-changing {
+  animation: statusPulse 0.5s ease-in-out;
+}
+
+/* Notification toast animations */
+.presence-notification {
+  animation: slideInFromRight 0.3s ease-out;
+}
+
+@keyframes slideInFromRight {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}

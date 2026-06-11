@@ -1,0 +1,1615 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "dashboard": "ダッシュボード",
+    "supervisorGroup": {
+      "title": "スーパーバイザーワークスペース",
+      "agentManagement": "オペレーターモニタリング",
+      "seatManagement": "座席管理",
+      "callManagement": "通話管理",
+      "callHistory": "通話履歴",
+      "callHistoryDetail": "通話詳細"
+    },
+    "agentGroup": {
+      "title": "オペレーターワークスペース",
+      "cmWorking": "オペレーター・ワークスペース",
+      "knowledgeBase": "ナレッジベース"
+    },
+    "userManagement": {
+      "title": "ユーザー管理",
+      "groupList": "チーム一覧",
+      "userList": "ユーザー一覧",
+      "userRoleList": "ロール一覧",
+      "userLogging": "ユーザーログ"
+    },
+    "advanceGroup": {
+      "title": "高度な設定",
+      "administration": "設定",
+      "config": "アラート",
+      "notification": "通知",
+      "settingSeatMap": "座席レイアウト",
+      "recording": "通話シミュレーション（テスト専用）",
+      "summaryTemplate": "要約テンプレート",
+      "aiGuidance": "AIガイダンス",
+      "aiChecklist": "AIチェックリスト"
+    },
+    "silentMonitoring": "オペレーターモニタリング",
+    "silentMonitoringDetail": "サイレントモニタリング"
+  },
+  "auth": {
+    "signIn": {
+      "welcome": "Agent Assist へようこそ。",
+      "subtitle": "ログインを続行してください",
+      "languageSelector": {
+        "label": "言語",
+        "placeholder": "言語を選択"
+      }
+    },
+    "signOut": "ログアウト"
+  },
+  "seatingManagement": {
+    "title": "スーパーバイザーワークスペース",
+    "dashboardTitle": "席の管理",
+    "inCall": "通話中",
+    "onlineTime": "オンライン時間",
+    "offlineTime": "オフライン時刻",
+    "latestActivity": "最近のアクティビティ",
+    "extension": "端末",
+    "online": "オンライン",
+    "offline": "オフライン",
+    "lastCall": "直近の通話",
+    "durationCall": "通話時間",
+    "holdCallTime": "保留時間",
+    "alertKeyword": "禁止ワード",
+    "alertTitle": "アラート",
+    "raiseHand": "挙手",
+    "messageTitle": "メッセージ",
+    "customerEmotionsTitle": "顧客感情",
+    "callDetailsTitle": "通話の詳細",
+    "lastCallDetailsTitle": "前回の通話詳細",
+    "agentList": "オペレーター一覧",
+    "allDevices": "全て（{{quantity}}端末）",
+    "allDevice": "全て（{{quantity}}端末）",
+    "noDevice": "デバイスなし",
+    "group": "チーム",
+    "selectGroup": "グループを選択",
+    "statusGenesys": "ジェネシスのステータス",
+    "emotions": {
+      "smile": "笑顔",
+      "neutral": "普通",
+      "angry": "怒り"
+    },
+    "lastestConversationTitle": "最新の会話",
+    "callSheet": {
+      "callSheetTitle": "通話情報",
+      "agentInfo": "オペレーター情報",
+      "detail": "詳細",
+      "conversationDetailsTitle": "会話",
+      "noCall": "通話なし",
+      "lastCall": "最新の通話",
+      "duration": "通話時間",
+      "callId": "コールID",
+      "holdingCallTime": "現在の保留時間",
+      "numberOfHold": "保留回数（合計時間 ）",
+      "startTime": "開始時刻",
+      "alertTitle": "警告ラベル",
+      "topic": "トピック",
+      "keywords": "キーワード",
+      "tag": "タグ",
+      "hold": "保留",
+      "unhold": "保留解除",
+      "customerEmotion": "顧客感情",
+      "alarmKeyword": "禁止ワード",
+      "specialSupervision": "特別監督に追加",
+      "agentId": "オペレーターID",
+      "status": "ステータス",
+      "device": "内線番号",
+      "holdDurationUnit": "秒"
+    },
+    "alertSheet": {
+      "title": "通話アラート",
+      "unread": "未読",
+      "read": "既読",
+      "hasNewAlert": "新しいアラートがあります",
+      "raiseHand": "手を挙げ",
+      "callAlert": "通話アラート",
+      "showMore": "もっと見る",
+      "showLess": "表示を減らす",
+      "seeDetails": "詳細を見る"
+    },
+    "agentListSheet": {
+      "title": "オペレーター",
+      "incomingCall": "着信",
+      "outGoingCall": "発信",
+      "missedCall": "不在着信"
+    },
+    "noPeople": "この席には誰も座っていません。",
+    "seatEmpty": "空席です",
+    "ready": "準備完了",
+    "stt": "席",
+    "genesysFilter": {
+      "all": "すべて",
+      "available": "応答可能",
+      "away": "離席中",
+      "busy": "取り込み中",
+      "offline": "オフライン",
+      "break": "休憩中",
+      "meal": "食事中",
+      "meeting": "会議中",
+      "training": "トレーニング中",
+      "idle": "待機中",
+      "interacting": "インタラクション中",
+      "communicating": "通信中",
+      "notResponding": "応答なし",
+      "afterCallWork": "後処理中",
+      "hold": "保留中",
+      "outOfOffice": "不在"
+    }
+  },
+  "agentManagement": {
+    "title": "オペレーターモニタリング",
+    "statusSummary": {
+      "present": "在席中",
+      "incall": "インタラクション中",
+      "incomingCall": "着信",
+      "outgoingCall": "発信",
+      "free": "待機中"
+    },
+    "allCall": "すべての通話",
+    "groupManagement": "チーム別管理",
+    "layoutManagement": "レイアウト",
+    "specialSupervision": "特別監視",
+    "seatManagement": "座席別管理",
+    "callManagement": "通話ごとの管理",
+    "presentationManagement": "プレゼンテーションを管理する",
+    "callListTable": {
+      "columnHeader": {
+        "time": "時間",
+        "ucid": "UCID",
+        "agentName": "オペレーター",
+        "group": "グループ",
+        "direction": "方向",
+        "duration": "通話時間",
+        "phoneNumber": "電話番号",
+        "campaign": "キャンペーン",
+        "checkList": "チェックリスト",
+        "customerEmotion": "顧客の感情",
+        "emotionalTrends": "感情の傾向",
+        "violateQuantity": "違反件数",
+        "message": "メッセージ",
+        "action": "操作"
+      },
+      "outgoing": "発信",
+      "incoming": "着信",
+      "filter": {
+        "label": "フィルター",
+        "searchBy": "{{field}}で検索"
+      },
+      "detail": "詳細"
+    }
+  },
+  "knowledgeBase": {
+    "title": "ナレッジベース",
+    "topicTable": {
+      "total": "合計件数",
+      "addNew": "トピックを追加",
+      "filter": {
+        "tag": "タグ",
+        "priority": "優先度",
+        "datePickerRangePlaceholder": "日付を選択"
+      },
+      "optionTags": {
+        "PL1": "タグ1",
+        "PL2": "タグ2",
+        "PL3": "タグ3"
+      },
+      "optionPriorities": {
+        "1": "低",
+        "2": "中",
+        "3": "高"
+      },
+      "columnHeader": {
+        "id": "ドキュメントID",
+        "tag": "フォルダ",
+        "type": "ドキュメント種類",
+        "title": "ドキュメントタイトル",
+        "createdAt": "同期日付",
+        "updatedAt": "更新日時",
+        "priority": "優先度",
+        "btnEdit": "編集",
+        "btnView": "ビュー",
+        "btnDelete": "削除"
+      }
+    },
+    "createTopicModal": {
+      "title": "ドキュメントタイトル",
+      "form": {
+        "title": "ドキュメントタイトル",
+        "titlePlaceholder": "入力...",
+        "priority": "優先度",
+        "priorityPlaceholder": "選択してください...",
+        "tag": "タグ",
+        "detailTopicLabel": "詳細内容",
+        "uploadType": {
+          "manual": "手動",
+          "upload": "ファイルをアップロード",
+          "link": "リンク"
+        },
+        "detailTopicPlaceholder": "トピック内容を入力",
+        "detailTopicLinkPlaceholder": "リンクを入力"
+      },
+      "uploadFile": {
+        "chooseFileLabel": "ファイルを選択",
+        "totalFileEmpty": "未入力",
+        "supportFormat": "対応フォーマット：.PDF / .DOCX",
+        "maximumSize": "最大サイズ：10MB"
+      },
+      "keywordTitle": "キーワード",
+      "keywordPlaceholder": "キーワードを入力...",
+      "btnAddKeyword": "追加",
+      "btnClose": "キャンセル",
+      "btnSubmit": "保存"
+    },
+    "editTopicModal": {
+      "title": "優先度を編集"
+    },
+    "viewTopicModal": {
+      "title": "ドキュメントを見る"
+    },
+    "deleteTopicModal": {
+      "title": "トピックを削除",
+      "messConfirm": "このトピックを削除してもよろしいですか？",
+      "btnDelete": "削除",
+      "btnCancel": "キャンセル",
+      "titleSuccess": "成功",
+      "messSucces": "トピックの削除に成功しました",
+      "success": "成功した変化"
+    },
+    "updatePriorityModal": {
+      "title": "優先度の更新",
+      "messConfirm": "{{priority}}を{{total}}件のレコードに更新してもよろしいですか？",
+      "btnConfirm": "確認する",
+      "btnCancel": "キャンセル",
+      "success": "更新に成功しました。",
+      "updateSuccess": "優先度の更新が完了しました。"
+    }
+  },
+  "cmWorking": {
+    "title": "オペレーターワーキング",
+    "showMore": "もっと見る",
+    "showLess": "表示を減らす",
+    "callStatusModal": {
+      "free": "待機中",
+      "inCall": "通話中",
+      "finished": "終了",
+      "endCall": "サポートセッションを終了する"
+    },
+    "callDetailsModal": {
+      "title": "通話詳細",
+      "phoneNumber": "電話番号",
+      "callId": "通話ID",
+      "startTime": "開始時刻"
+    },
+    "botMessage": {
+      "title": "ネガティブな感情が検出されました",
+      "message": "ご理解のほどよろしくお願いいたします。すぐに確認いたします。"
+    },
+    "customerMessage": {
+      "title": "顧客"
+    },
+    "transcription": "文字起こし",
+    "conversationTab": "会話",
+    "sentimentTab": "感情分析",
+    "postCallDetails": "通話詳細",
+    "knowledgeCandidatesModal": {
+      "title": "情報データ",
+      "noData": "データなし",
+      "searchPlaceholder": "ナレッジ検索",
+      "transcriptLook": "の情報をご確認いただくには、カードを1つ選択してください。",
+      "keywordDetected": "システムにより検出されたトピック：",
+      "sendSupport": "サポートを送信",
+      "reload": "再読み込み",
+      "tablist": {
+        "relatedKnowledge": "関連ナレッジ",
+        "reception": "受付",
+        "navigation": "ナビゲーション"
+      },
+      "linkPublicTitle": "ドキュメントリンク",
+      "linkPublicHere": "ここ",
+      "errorMessage": {
+        "DOCUMENT_NOT_FOUND": "該当ドキュメント「{{docId}}」が見つかりません。"
+      }
+    },
+    "topicSearch": {
+      "searchTopic": "トピック検索",
+      "searching": "検索中",
+      "searchResults": "検索結果"
+    },
+    "summaryModal": {
+      "title": "要約内容",
+      "createPrompt": "サマリー",
+      "customerDetails": "顧客情報",
+      "customerName": "顧客名",
+      "customerPhone": "顧客電話番号",
+      "callDetails": "通話詳細",
+      "edit": "編集"
+    },
+    "genAI": {
+      "title": "GenAIに質問",
+      "messageLabel": "質問を入力"
+    },
+    "summary": {
+      "empty": "データなし",
+      "emptyDescription": "会話を要約するにはプロンプト\nテンプレートを選択します。",
+      "selectTemplatePlaceholder": "要約テンプレートを選択してください。",
+      "selectTemplateLabel": "選択中のテンプレート",
+      "btnSummary": "要約",
+      "clickToCopy": "クリックしてコピー",
+      "btnEdit": "編集",
+      "btnSave": "保存",
+      "btnCopy": "コピー"
+    }
+  },
+  "widget": {
+    "chat": {
+      "title": "チャット",
+      "subTitle": "スーパーバイザーとチャット",
+      "senderPlaceHolder": "メッセージを入力..."
+    }
+  },
+  "chat": {
+    "live_chat": "ライブチャット",
+    "teams": "チーム",
+    "send": "送信",
+    "loading": "読み込み中...",
+    "no_friends": "利用可能な友達がいません",
+    "online": "オンライン",
+    "offline": "オフライン",
+    "loading_conversation": "会話を読み込み中...",
+    "start_conversation": "チャットを開始<br>左側からメンバーを選択してメッセージを送信してください",
+    "message_placeholder": "{{name}} にメッセージを送る...",
+    "consultation_placeholder": "相談...",
+    "search_messages": "メッセージを検索",
+    "loading_previous_messages": "以前のメッセージを読み込み中...",
+    "beginning_of_conversation": "• 会話の始まり •",
+    "start_chat": "チャットを開始",
+    "select_friend_instruction": "左側からメンバーを選択してメッセージを送信してください",
+    "guest": "ゲスト",
+    "select_friend_placeholder": "友達を選択してください...",
+    "status": {
+      "online": "オンライン",
+      "offline": "オフライン"
+    },
+    "presence": {
+      "statusChanged": "ステータスが変更されました",
+      "userIsNow": "{{name}} は現在 {{status}} です"
+    },
+    "tooltip": {
+      "userOnline": "{{name}} はオンラインです",
+      "userOfflineSince": "{{name}} の最終活動時刻: {{time}}",
+      "userStatus": "{{name}} は {{status}} です",
+      "availableToChat": "チャット可能"
+    },
+    "system": {
+      "title": "システム",
+      "svSupported": "スーパーバイザーは、挙手の合図を受け取った後、オペレーターのサポートを開始しました。"
+    }
+  },
+  "dataTable": {
+    "pagination": {
+      "rowPerPageLabel": "ページあたりの行数",
+      "pageLabel": "ページ",
+      "ofLabel": "／",
+      "ofRow": "／",
+      "rowSelected": "行選択済み"
+    }
+  },
+  "success": "成功",
+  "user": {
+    "title": "ユーザー管理",
+    "searchByName": "名前による検索...",
+    "fullName": "氏名",
+    "email": "メールアドレス",
+    "userName": "ユーザー名",
+    "role": "ロール",
+    "status": "ステータス",
+    "action": "操作",
+    "addUser": "ユーザーを追加",
+    "refId": "オペレーターID",
+    "group": "チーム",
+    "btnEdit": "編集",
+    "search": "検索",
+    "refreshStatus": "ステータス更新",
+    "checking": "確認中...",
+    "exportUserLoggings": "ログをエクスポート",
+    "tooltipExport": "直近30日間のデータから最大3000件までのダウンロードが可能です。",
+    "validationResult": {
+      "checkComplete": "ユーザーステータス検証が完了しました",
+      "error": "ユーザーステータスの検証中にエラーが発生しました",
+      "noUsers": "検証するユーザーがありません",
+      "noValidEmails": "検証する有効なメールがありません",
+      "tooltipText": "validate-users-bulk APIを通じて{{count}}ユーザーのステータスを検証"
+    },
+    "roleManagement": {
+      "title": "ロール管理",
+      "roleName": "ロール名",
+      "description": "説明",
+      "addRole": "ロールを追加",
+      "editRole": "権限編集",
+      "deleteRoleTitle": "権限を削除",
+      "updateRoleTitle": "権限情報を編集",
+      "permission": "権限",
+      "selectPermission": "権限を選択",
+      "deleteRoleWarning": "この権限を削除してもよろしいですか？",
+      "editSuccess": "権限の更新が完了しました。",
+      "errorMessage": {
+        "required": "権限は入力必須です。"
+      }
+    },
+    "errors": {
+      "AGENT_CANNOT_IN_MULTIPLE_GROUPS": "オペレーターは1つのチームしか選択できません。",
+      "QA_CANNOT_IN_ANY_GROUP": "SVまたはオペレーターのみチームを選択できます。",
+      "ONLY_SV_OR_CM_CAN_IN_GROUP": "SVまたはオペレーターのみチームを選択できます。"
+    },
+    "modal": {
+      "addTitle": "新しいユーザーを作成",
+      "updateTitle": "ユーザー情報を更新",
+      "deleteTitle": "ユーザーを削除",
+      "role": "ロール",
+      "group": "チーム",
+      "selectGroup": "グループを選択",
+      "refId": "オペレーターID",
+      "selectRole": "ロールを選択",
+      "deleteUserWarning": "このユーザーを削除してもよろしいですか？",
+      "refIdInvalid": "オペレーターIDは、メールアドレスと同じものを入力してください。",
+      "messageSuccess": "ユーザー情報の更新が完了しました。"
+    },
+    "logging": {
+      "title": "ユーザーログ",
+      "table": {
+        "createdAt": "日時",
+        "updater": "ユーザー",
+        "role": "ロール",
+        "type": "種類",
+        "action": "操作",
+        "description": "説明"
+      },
+      "filter": {
+        "description": "検索",
+        "type": "種類",
+        "role": "ロール"
+      },
+      "authentication": "認証",
+      "authorization": "認可"
+    }
+  },
+  "userGroup": {
+    "title": "チーム一覧",
+    "name": "チーム名",
+    "code": "チームコード",
+    "status": "状態",
+    "leader": "メンバー（SV）",
+    "member": "メンバー（オペレーター）",
+    "actions": "操作",
+    "btnAdd": "チームを追加",
+    "btnEdit": "編集",
+    "btnDelete": "削除",
+    "statusCode": {
+      "active": "有効",
+      "inactive": "無効"
+    },
+    "createModal": {
+      "title": "チームを追加",
+      "messageSuccess": "チームの追加が完了しました。",
+      "messageErrorMember": "ユーザー {{user-name}} は既に別のチームに所属しています。",
+      "messageErrorGroupNameExists": "グループ名は既に存在します",
+      "placeholderLeader": "SVを選択",
+      "placeholderAgent": "オペレーターを選択",
+      "placeholderName": "チーム名を入力",
+      "placeholderCode": "チームコードを入力",
+      "requiredName": "チーム名は入力必須です。"
+    },
+    "editModal": {
+      "title": "チーム情報を編集",
+      "messageSuccess": "チームの更新が完了しました。"
+    },
+    "deleteModal": {
+      "title": "チーム削除の確認",
+      "messageConfirm": "<strong>{{group}}</strong>を削除してもよろしいですか？<br>この操作は元に戻せません。",
+      "messageSuccess": "チームの削除が完了しました。"
+    }
+  },
+  "permission": {
+    "title": "権限",
+    "role": "ロール",
+    "permission": "権限",
+    "permissions": "権限一覧",
+    "action": "操作",
+    "addPermission": "権限を追加",
+    "addRole": "ロールを追加",
+    "editRole": "ロールを編集",
+    "deleteRole": "ロールを削除",
+    "editPermission": "権限を編集",
+    "deletePermission": "権限を削除"
+  },
+  "recording": {
+    "pageTitle": "通話シミュレーション（テスト専用）",
+    "startRecording": "通話開始",
+    "stopRecording": "通話終了",
+    "recordingObject": "通話オブジェクト",
+    "recordingLang": "通話言語",
+    "gotoCallDetail": "通話詳細へ移動"
+  },
+  "common": {
+    "send": "送信",
+    "agent": "オペレーター（あなた）",
+    "deleteSuccess": "削除成功",
+    "deleteCompleted": "削除完了",
+    "addSuccess": "追加成功",
+    "addCompleted": "追加完了",
+    "updateSuccess": "更新成功",
+    "updateCompleted": "更新完了",
+    "saveSuccess": "保存成功",
+    "activeSuccess": "有効化成功",
+    "inactiveSuccess": "無効化成功",
+    "duplicateError": "重複エラー",
+    "success": "成功",
+    "error": "エラー",
+    "close": "近い",
+    "back": "戻る",
+    "cancel": "キャンセル",
+    "save": "保存",
+    "create": "新規作成",
+    "update": "更新",
+    "delete": "削除",
+    "notFound": "データなし",
+    "select": "選択",
+    "priority": {
+      "high": "高",
+      "medium": "中",
+      "low": "低"
+    },
+    "tag": {
+      "open": "オープン",
+      "stop": "停止中",
+      "payment": "支払い",
+      "accident": "事故"
+    },
+    "customer": "顧客",
+    "open": "オープン",
+    "stop": "停止中",
+    "payment": "支払い",
+    "accident": "事故",
+    "noData": "データなし",
+    "copy": "コピー",
+    "select_prompt": "プロンプトを選択...",
+    "warning": "警告",
+    "warningFrom": "{{agentName}}からの警告",
+    "channel": "チャネル",
+    "content": "内容",
+    "information": "情報",
+    "inbound": "着信",
+    "outbound": "発信",
+    "sessionExpired": "ログインセッションの有効期限が切れました。",
+    "accessDenied": "このページにアクセスする権限がありません。",
+    "accessDeniedDescription": "再度ログインしてください。",
+    "agentAccessLimited": "同時アクセス数の上限を超えました",
+    "contactAdmin": "システム管理者に連絡してください。",
+    "all": "全て",
+    "fieldRequired": "必須フィールド",
+    "status": "ステータス",
+    "group": "グループ",
+    "raiseHand": "挙手",
+    "requestSupport": "{{agentName}} からサポートをリクエストする",
+    "gender": {
+      "male": "男性",
+      "female": "女性",
+      "other": "その他"
+    },
+    "emotion": {
+      "emotionLabel": {
+        "positive": "ポジティブ",
+        "neutral": "ニュートラル",
+        "negative": "ネガティブ"
+      },
+      "emotionTrend": {
+        "up": "上昇",
+        "down": "下降",
+        "sideway": "横ばい"
+      }
+    },
+    "copySuccessTitle": "コピー成功",
+    "copySuccessMessage": "クリップボードにコピーが完了しました。",
+    "copyErrorTitle": "コピー失敗",
+    "pleaseTryAgain": "しばらくしてから再試行してください",
+    "add": "追加",
+    "datePickerRangePlaceholder": "日付を選択 (yyyy/mm/dd - yyyy/mm/dd)",
+    "clear": "すべてクリア",
+    "reset": "リセット",
+    "clearFilter": "フィルターをクリア",
+    "ascent": "昇順",
+    "descent": "降順",
+    "hide": "非表示",
+    "noInfo": "情報なし"
+  },
+  "genesys": {
+    "status": {
+      "all": "すべて",
+      "available": "応答可能",
+      "away": "離席中",
+      "busy": "取り込み中",
+      "offline": "オフライン",
+      "break": "休憩中",
+      "meal": "食事中",
+      "meeting": "会議中",
+      "training": "トレーニング中",
+      "idle": "待機中",
+      "interacting": "インタラクション中",
+      "communicating": "通信中",
+      "notResponding": "応答なし",
+      "afterCallWork": "後処理中",
+      "hold": "保留中",
+      "outOfOffice": "不在"
+    }
+  },
+  "notification": {
+    "title": "通知",
+    "titleManual": "通知",
+    "titleAuto": "アラート",
+    "noNotification": "通知はありません",
+    "pleaseTryAgain": "しばらくしてから再試行してください",
+    "viewAllActivity": "すべてのアクティビティを表示",
+    "markAllAsRead": "すべて既読にする",
+    "showMore": "もっと見る",
+    "showLess": "表示を減らす",
+    "warningTitleFirst": "コールオブ",
+    "warningTitleLast": "の通話に新しい警告があります！"
+  },
+  "configPage": {
+    "title": "アラート設定"
+  },
+  "menuConfigTab": {
+    "Emotion": "感情",
+    "Length": "通話時間",
+    "Keywords": "キーワード",
+    "Holdcall": "保留",
+    "ConcurrentAccess": "同時アクセス"
+  },
+  "emotionTab": {
+    "title": "感情",
+    "description": "このアラートはしきい値を超えた場合にサイトで表示されます。",
+    "thresholdLabel": "しきい値",
+    "thresholdPlaceholder": "入力",
+    "thresholdDescription": "このアラートはしきい値を超えた場合にサイトで表示されます（単位：％）。",
+    "saveSuccess": "設定の保存が正常に完了しました。",
+    "errorMessage": {
+      "min": "0より大きい必要があります",
+      "max": "100以下である必要があります"
+    }
+  },
+  "lengthTab": {
+    "title": "通話時間に関するアラート設定",
+    "description": "通話時間と待機時間とアラート表示時間のしきい値を設定します。",
+    "lengthLabel": "1通話の最大時間",
+    "inputPlaceholder": "時間のしきい値を入力してください",
+    "lengthDescription": "1回あたりの最大通話時間を秒単位で指定します。この時間を超えると、システムがSVとオペレーターにアラートを送信します。",
+    "idleTimeLabel": "最大待機時間",
+    "idleTimeDescription": "待機中ステータスから他のステータスに切り替わるまでの最大待機時間を秒単位で指定します。この時間を超えると、システムがSVとオペレーターにアラートを送信します。",
+    "notiDisplayTimeLabel": "アラートの最大表示時間",
+    "notiDisplayTimeDescription": "SVとオペレーターの画面に表示されるアラートの最大表示時間を秒単位で指定します。",
+    "saveSuccess": "設定の保存が完了しました。",
+    "errorMessage": "整数（1～n）を入力してください。"
+  },
+  "concurrentAccessTab": {
+    "title": "同時アクセス",
+    "description": "同時にアクセスできるユーザー数の上限",
+    "concurrentLabel": "ユーザー数",
+    "concurrentPlaceholder": "ユーザー数",
+    "concurrentDescription": "この上限は、エージェントの役割を持つユーザーにのみ適用されます。",
+    "saveSuccess": "更新に成功しました"
+  },
+  "keywordsTab": {
+    "title": "NGワードに関するアラート設定",
+    "description": "このキーワード設定により、通話中にキーワードが検出されると、システムはそのキーワードをハイライトし、SVとオペレーターにアラートを送信します。",
+    "keywordLabel": "キーワード",
+    "searchPlaceholder": "キーワードで検索",
+    "btnAdd": "キーワードを追加",
+    "saveSuccess": "更新が成功しました",
+    "addSuccess": "キーワードを追加しました",
+    "updateSuccess": "キーワードの更新が完了しました。",
+    "type": {
+      "agent": "オペレーター",
+      "customer": "顧客",
+      "both": "両方"
+    },
+    "color": "色",
+    "speaker": "話者",
+    "table": {
+      "text": "キーワード",
+      "color": "色",
+      "speaker": "話者",
+      "triggerThreshold": "出現回数",
+      "createdAt": "作成日",
+      "updatedAt": "更新日",
+      "action": "操作"
+    },
+    "dialog": {
+      "common": {
+        "selectSpeaker": "話者",
+        "keyword": "キーワード",
+        "keywordPlaceholder": "キーワードを入力",
+        "add": "追加",
+        "numberOfKeyword": "アラート／ハイライトを開始する出現回数（回目以降）",
+        "highlight": "ハイライト色",
+        "selectColor": "選択した色でキーワードがハイライトされます。",
+        "textErrorMessage": "キーワードを1つ以上入力してください。",
+        "thresholdErrorMessage": "回数を選択。",
+        "colorErrorMessage": "ハイライトが有効になっている場合は色を選択してください。"
+      },
+      "create": {
+        "title": "キーワードを追加",
+        "createSuccessTitle": "追加成功",
+        "createSuccessDescription": "キーワードの追加が完了しました。",
+        "createErrorTitle": "追加失敗",
+        "createErrorDescription": "キーワードの追加中にエラーが発生しました。もう一度お試しください。",
+        "duplicateKeyword": "重複したキーワードは追加できません。"
+      },
+      "update": {
+        "title": "キーワードを編集"
+      },
+      "delete": {
+        "title": "キーワード削除の確認",
+        "description": "キーワード「{{keyword}}」を削除してもよろしいですか？<br>この操作は元に戻せません。",
+        "deleteSuccessTitle": "削除成功",
+        "deleteSuccessDescription": "キーワードの削除が完了しました。",
+        "deleteErrorTitle": "削除に失敗しました",
+        "deleteErrorDescription": "キーワードの削除中にエラーが発生しました。もう一度お試しください。"
+      },
+      "multipleDelete": {
+        "title": "キーワードの一括削除の確認",
+        "description": "選択した {{quantity}} 個のキーワードを削除してもよろしいですか？<br>この操作は元に戻せません。",
+        "deleteSuccessTitle": "削除成功",
+        "deleteSuccessDescription": "キーワードの削除が完了しました。",
+        "deleteErrorTitle": "削除に失敗しました",
+        "deleteErrorDescription": "キーワードの削除中にエラーが発生しました。もう一度お試しください。"
+      },
+      "duplicateKeyword": {
+        "validKeywordMessage": "重複エラー",
+        "validKeywordMessageDescription": "以下のキーワードは既に存在しています。",
+        "back": "戻る",
+        "cancel": "キャンセル",
+        "confirmAndReplace": "上書きして確定"
+      }
+    }
+  },
+  "holdCallTab": {
+    "title": "通話保留に関するアラート設定",
+    "description": "通話保留に関するしきい値を設定します。これらの時間を超えると、システムがSVとオペレーターにアラートを送信します。",
+    "maxHoldCountLabel": "1通話あたりの保留回数の上限（回）",
+    "maxHoldCountPlaceholder": "最大保留回数を入力",
+    "maxHoldCountDescription": "1回の通話でオペレーターが保留にできる最大回数。",
+    "maxHoldDurationLabel": "1回あたりの保留時間上限（秒）",
+    "maxHoldDurationPlaceholder": "最大保留時間を入力",
+    "maxHoldDurationDescription": "1回の保留に許可される最大時間（単位：秒）。",
+    "maxTotalHoldDurationLabel": "1通話あたりの保留時間合計の上限（秒）",
+    "maxTotalHoldDurationPlaceholder": "最大保留時間の合計を入力",
+    "maxTotalHoldDurationDescription": "1回の保留あたりの最大許可時間（単位：秒）。",
+    "saveSuccess": "設定の保存が完了しました。"
+  },
+  "notificationTable": {
+    "title": "通知",
+    "btnAdd": "通知を追加",
+    "column": {
+      "stt": "番号",
+      "title": "タイトル",
+      "message": "メッセージ",
+      "recipient": "受信者",
+      "action": "操作",
+      "createdAt": "作成日時",
+      "updatedAt": "更新日時",
+      "searchPlaceholder": "タイトルで検索"
+    }
+  },
+  "createNotificationModal": {
+    "title": "通知を追加",
+    "form": {
+      "titleLabel": "タイトル",
+      "titlePlaceholder": "タイトルを入力",
+      "messageLabel": "メッセージ",
+      "messagePlaceholder": "メッセージを入力",
+      "recipientsLabel": "受信者",
+      "recipientField": {
+        "all": "全て",
+        "allDescription": "データ管理権限に基づく（SVは同じグループのSVとCMへ送信、HeadはすべてのSVとCMへ送信）",
+        "group": "チーム",
+        "groupDescription": "選択したチームのすべてのメンバー.",
+        "allUsers": "すべてのユーザー",
+        "allUsersDescription": "システム内のすべてのユーザーです。",
+        "selectGroup": "チームを選択"
+      },
+      "recipientsAll": "すべてのユーザー",
+      "recipientsAllDes": "すべてのユーザーがこのメッセージを受け取ります。",
+      "validRecipientGroupMessage": "グループは必須です"
+    },
+    "required": "タイトルは入力必須です。",
+    "requiredMessage": "メッセージは入力必須です。",
+    "success": "通知の追加が完了しました。",
+    "notFound": "チームが見つかりません。"
+  },
+  "editNotificationModal": {
+    "title": "通知を編集",
+    "success": "通知の更新が完了しました。"
+  },
+  "deleteNotificationModal": {
+    "title": "通知削除の確認",
+    "confirm": "通知「{{title}}」を削除してもよろしいですか？<br>この操作は元に戻せません。",
+    "success": "通知の削除に成功しました",
+    "deleteSuccess": "通知の削除が完了しました。",
+    "btnCancel": "キャンセル",
+    "btnDelete": "削除"
+  },
+  "prompt": {
+    "default": "デフォルト",
+    "one": "要約",
+    "two": "感情サマリー",
+    "three": "顧客情報"
+  },
+  "dashboard": {
+    "title": "ダッシュボード",
+    "report": "レポート"
+  },
+  "noRoles": "ロールがありません。管理者に連絡してください",
+  "callHistory": {
+    "title": "通話履歴",
+    "callHistoryTable": {
+      "columnHeader": {
+        "time": "開始時刻",
+        "duration": "通話時間",
+        "holdDuration": "保留時間",
+        "ucid": "コールID",
+        "agentName": "オペレーター",
+        "extension": "端末",
+        "group": "チーム",
+        "direction": "通話方向",
+        "phone": "電話番号",
+        "checkList": "AIチェックリスト",
+        "customerSentiment": "顧客感情",
+        "violation": "違反",
+        "goodSignal": "良いサイン",
+        "notice": "注意",
+        "tag": "タグ",
+        "docId": "ナレッジベース数",
+        "action": "アクション",
+        "summary": "要約",
+        "btnDetail": "詳細"
+      },
+      "totalCall": "合計通話数",
+      "inbound": "着信",
+      "outbound": "発信",
+      "searchByUCID": "コールIDで検索",
+      "searchByPhone": "顧客の電話番号で検索",
+      "searchByAgent": "オペレーターで検索",
+      "exportCalls": "通話リストをエクスポート",
+      "tooltipExport": "最大1000件までエクスポート可能（超過分は自動で切り捨て）",
+      "columnHidden": {
+        "title": "表示",
+        "all": "すべて表示",
+        "start": "開始時刻",
+        "duration": "通話時間",
+        "holdDuration": "保留時間",
+        "id": "コールID",
+        "agent": "オペレーター",
+        "extension": "端末",
+        "docId": "ナレッジ_ID",
+        "group": "チーム",
+        "type": "通話方向",
+        "phone": "電話番号",
+        "checkList": "AIチェックリスト",
+        "sentiment": "顧客感情",
+        "violation": "違反",
+        "goodSignal": "良いサイン",
+        "notice": "注意",
+        "tag": "タグ",
+        "actions": "アクション"
+      },
+      "tag": {
+        "placeholder": "タグを検索",
+        "option": "件を選択中"
+      },
+      "filter": {
+        "resetFilter": "フィルターリセット",
+        "timePeriod": "間隔",
+        "group": "チームを選択",
+        "from": "開始時刻",
+        "to": "終了時刻",
+        "tag": "タグ",
+        "clear": "すべてクリア",
+        "apply": "適用",
+        "btnCancel": "キャンセル"
+      }
+    }
+  },
+  "callHistoryDetail": {
+    "title": "通話詳細",
+    "agent": "CM",
+    "silence": "サイレンス",
+    "customer": "顧客",
+    "agentId": "オペレーターID",
+    "callInfo": {
+      "title": "通話情報",
+      "id": "通話ID(UCID)",
+      "startTime": "開始時刻",
+      "duration": "通話時間",
+      "phoneNumber": "電話番号",
+      "direction": "通話の方向",
+      "gender": "顧客の性別",
+      "holdTimeQuantity": "保留回数",
+      "holdTimeTotal": "合計時間",
+      "emotionTrend": " 顧客感情"
+    },
+    "playSpeed": "再生速度",
+    "copy": "コピー",
+    "summaryTemplatePlaceholder": "要約テンプレートを選択",
+    "transcription": "文字起こし",
+    "callDetail": "通話詳細",
+    "searchCallDetailPlaceholder": "通話内容を検索",
+    "undetermined": "未確定",
+    "callSummary": {
+      "title": "通話要約",
+      "empty": "空",
+      "summary": "要約",
+      "history": "履歴",
+      "summaryDescription": "通話のサマリーをクリック",
+      "emptySummary": "サマリーがありません",
+      "templateSelecting": "選択中",
+      "btnCopy": "コピー",
+      "btnEdit": "編集",
+      "btnSave": "保存",
+      "btnReportError": "修正してエラーを報告",
+      "historyEmpty": "履歴データはまだありません。",
+      "historyActionCreate": "「{{template_name}}」テンプレートで要約を作成しました。",
+      "historyActionEdit": "「{{template_name}}」テンプレートを編集しました。",
+      "historyActionReportError": "「{{template_name}}」テンプレートのエラーを報告しました。",
+      "editSuccess": "要約の編集に成功しました"
+    },
+    "summary": {
+      "title": "要約完了",
+      "createSuccess": "要約が正常に完了しました。"
+    },
+    "warningLabel": {
+      "title": "警告タグ",
+      "empty": "空"
+    },
+    "dataInfo": {
+      "title": "データ情報"
+    },
+    "historyChat": {
+      "title": "ライブチャット履歴"
+    },
+    "tags": {
+      "title": "通話タグ",
+      "currentTags": "現在のタグ",
+      "addTags": "タグを追加",
+      "noTagsAdded": "タグデータはまだありません。",
+      "searchPlaceholder": "既存のタグを検索...",
+      "availableTags": "利用可能なタグ:",
+      "createNewTag": "新しいタグを追加",
+      "enterTagName": "タグ名を入力",
+      "save": "保存",
+      "cancel": "キャンセル",
+      "tagExists": "このタグは既にこの通話に追加されています",
+      "tagAddedSuccess": "タグの追加が完了しました。",
+      "tagRemovedSuccess": "タグの削除が完了しました。",
+      "createTagFailed": "このタグ名は既に使用されています。別のタグ名を入力してください。",
+      "addTagFailed": "このタグ名は既に使用されています。別のタグ名を入力してください。",
+      "removeTagFailed": "通話からのタグ削除に失敗しました"
+    },
+    "reportErrorSummary": {
+      "title": "通話要約エラー",
+      "empty": "報告されたエラーはありません",
+      "template": "テンプレート",
+      "templateStatus": {
+        "false": "修正あり",
+        "true": "修正なし",
+        "notUsed": "未使用"
+      },
+      "groundTruth": "修正要約",
+      "aiSummary": "AI要約"
+    },
+    "reportErrorModal": {
+      "title": "通話要約のエラーを報告",
+      "templateName": "要約テンプレート",
+      "errorTick": "エラーとしてマーク",
+      "errorDescription": "エラー報告に要約の修正は必須です。",
+      "btnReportAndEdit": "修正してエラーを報告 ",
+      "createSuccess": "エラー報告が完了しました。",
+      "required": "最低1項目を選択してください。",
+      "createSuccessTitle": "報告完了",
+      "closeReadOnlyModal": "閉じる"
+    },
+    "aiKnowledge": {
+      "title": "AIナレッジアシスト"
+    },
+    "askGenAI": {
+      "title": "GenAIに質問"
+    },
+    "aiChecklist": {
+      "title": "AIチェックリスト",
+      "total": "すべて ({{quantity}})",
+      "mentioned": "完了 ({{quantity}})",
+      "notMentioned": "未完了 ({{quantity}})"
+    },
+    "memo": {
+      "dialog": {
+        "title": "メモ追加",
+        "placeholder": "新しいメモを入力",
+        "content": "メモ",
+        "time": "時間位置",
+        "error_required": "メモの内容を入力してください",
+        "saveNote": "保存",
+        "cancelNote": "キャンセル",
+        "confirmDelete": "メモ削除の確認",
+        "descriptionDelete": "このメモを削除してもよろしいですか？\nこの操作は元に戻せません。",
+        "btnDelete": "削除"
+      },
+      "addSuccess": "メモを追加しました",
+      "updateSuccess": "メモが正常に更新されました",
+      "deleteSuccess": "メモが正常に削除されました"
+    }
+  },
+  "summaryTemplate": {
+    "title": "要約テンプレート",
+    "total": "要約テンプレート件数",
+    "addNew": "テンプレートを追加",
+    "summaryTemplateColumn": {
+      "name": "テンプレート名",
+      "type": "種類",
+      "nodeGroupName": "ノードグループ名",
+      "node": "ノード",
+      "createdAt": "作成日時",
+      "updatedAt": "更新日時",
+      "active": "有効",
+      "default": "デフォルト",
+      "action": "操作",
+      "searchPlaceholder": "要約",
+      "directionFilter": "通話方向でフィルター",
+      "btnEdit": "編集",
+      "btnDuplicate": "複製"
+    },
+    "summaryTemplateType": {
+      "MAIN": "生成（要旨）",
+      "FULL": "抽出（詳細）",
+      "BOTH": "両方"
+    },
+    "createModal": {
+      "title": "要約テンプレートを追加",
+      "success": "要約テンプレートの追加が完了しました。",
+      "form": {
+        "name": "テンプレート名",
+        "namePlaceholder": "テンプレート名を入力",
+        "nameRequired": "テンプレート名は入力必須です。",
+        "type": "要約種類",
+        "nodeGroup": {
+          "label": "ノードグループ",
+          "placeholder": "ノードグループを選択"
+        },
+        "nodeName": {
+          "label": "ノード名",
+          "selectHint": "以下のノードから最大5つを選択し、通話の種類に合わせた構成で要約テンプレートを作成してください。",
+          "maxError": "1つの要約テンプレートにつき、選択できるノードは5件を超えることはできません。",
+          "minError": "ノードを少なくとも1つ選択する必要があります。"
+        },
+        "errors": {
+          "SUMMARY_TEMPLATE_NAME_EXISTS": "既に存在する要約テンプレート名です。別の要約テンプレート名を入力してください。"
+        }
+      }
+    },
+    "editModal": {
+      "title": "要約テンプレートを編集",
+      "success": "要約テンプレートの更新が完了しました。",
+      "confirmEdit": "要約編集の確認",
+      "description": "要約内容を編集してもよろしいですか？"
+    },
+    "duplicateModal": {
+      "title": "要約テンプレートのコピー",
+      "success": "要約テンプレートの追加が完了しました。",
+      "submit": "追加"
+    },
+    "activeModal": {
+      "title": "要約テンプレートを有効化",
+      "activeTitle": "要約テンプレートを有効化",
+      "deactiveTitle": "要約テンプレートを無効化",
+      "activatedSuccess": "要約テンプレートの有効化が完了しました。",
+      "deactivatedSuccess": "要約テンプレートの無効化が完了しました。",
+      "confirmActivate": "この要約テンプレートを有効化してもよろしいですか？",
+      "confirmDeactivate": "この要約テンプレートを無効化してもよろしいですか？",
+      "activate": "有効化",
+      "deactivate": "無効化"
+    },
+    "deleteModal": {
+      "title": "要約テンプレート削除の確認",
+      "confirm": "要約テンプレート「{{name}}」を削除してもよろしいですか？<br>この操作は元に戻せません。",
+      "success": "要約テンプレートを削除しました。"
+    }
+  },
+  "settingSeatMap": {
+    "total": "座席レイアウト件数",
+    "title": "座席マップの設定",
+    "table": {
+      "columnHeader": {
+        "name": "レイアウト名",
+        "branch": "拠点",
+        "createdAt": "作成日時",
+        "updatedAt": "更新日時",
+        "action": "操作",
+        "btnEdit": "編集",
+        "btnDelete": "削除"
+      },
+      "filter": {
+        "searchPlaceholder": "レイアウト名で検索",
+        "branchPlaceholder": "拠点を検索",
+        "clear": "選択をクリア"
+      },
+      "addNew": "レイアウトを追加"
+    },
+    "seatMap": {
+      "layout": {
+        "label": "レイアウト名",
+        "placeholder": "レイアウト名を入力"
+      },
+      "branch": {
+        "location": {
+          "kanayama": "金山拠点",
+          "nisshin": "日進拠点",
+          "other": "その他"
+        },
+        "label": "拠点",
+        "labelFilter": "位置",
+        "placeholder": "拠点を選択",
+        "notFound": "拠点が見つかりません。",
+        "addNew": "新規追加"
+      },
+      "floor": {
+        "label": "フロア",
+        "placeholder": "フロアを選択",
+        "notFound": "フロアが見つかりません。",
+        "addNew": "新規追加"
+      },
+      "editTable": "レイアウトを編集",
+      "createTable": "レイアウト作成",
+      "gridLayout": "グリッドレイアウト",
+      "action": "操作",
+      "null": "空",
+      "notUsed": "未使用",
+      "anonymous": "匿名",
+      "details": "詳細を見る",
+      "dialog": {
+        "editSeat": {
+          "title": "シートを編集",
+          "name": "座席",
+          "extension": "内線番号",
+          "placeholderExt": "内線番号を入力",
+          "seatId": "シートID",
+          "placeholderSeatId": "シートIDを入力",
+          "btnCancel": "キャンセル",
+          "btnUpdate": "保存"
+        },
+        "deleteSeat": {
+          "title": "座席削除の確認",
+          "description": "<strong>{{seatId}}</strong>の座席を削除してもよろしいですか？<br>この操作を行うと、座席の情報が削除されます。",
+          "btnDelete": "削除",
+          "btnCancel": "キャンセル",
+          "confirmDelete": "行数と列数の編集の確認",
+          "confirm": "確認",
+          "descriptionDelete": "グリッド設定を変更すると、合計 {{number}} 件の既存の座席設定が削除されます。<br>変更を実行してもよろしいですか？",
+          "influenceScope": "削除対象シート情報"
+        },
+        "deleteSeatMap": {
+          "title": "レイアウト削除の確認",
+          "description": "<strong>「{{name}}」</strong>のレイアウトを削除してもよろしいですか？<br>この操作を行うと、担当者はこのレイアウト上でのモニタリングができなくなります。",
+          "btnDelete": "削除",
+          "btnCancel": "キャンセル"
+        },
+        "layoutEdit": {
+          "title": "行数と列数の編集の確認",
+          "description": "編集を行うと、既存のシート設定が失われる可能性があります。<br>本当に編集してもよろしいですか？",
+          "btnCancel": "キャンセル",
+          "btnUpdate": "更新",
+          "requiredMessage": "シートIDと内線番号を入力してください。"
+        },
+        "addBranch": {
+          "title": "拠点を追加",
+          "label": "拠点名",
+          "placeholder": "拠点名を入力",
+          "btnCancel": "キャンセル",
+          "btnAdd": "追加"
+        },
+        "addFloor": {
+          "title": "フロアを追加",
+          "label": "フロア名",
+          "placeholder": "フロア名を入力"
+        }
+      },
+      "errorMessage": {
+        "name": {
+          "required": "レイアウト名は入力必須です。",
+          "maxLength": "レイアウト名は最大{{halfWidth}}文字（半角）、または{{fullWidth}}文字（全角）までです。"
+        },
+        "branch": {
+          "required": "拠点は入力必須です。",
+          "existing": "この拠点名は既に使用されています。別の拠点名を入力してください。",
+          "maxLength": "拠点名は最大{{halfWidth}}文字（半角）、または{{fullWidth}}文字（全角）までです。"
+        },
+        "floor": {
+          "required": "フロア名は入力必須です。",
+          "existing": "このフロア名は既に使用されています。別のフロア名を入力してください。",
+          "maxLength": "フロア名は最大{{halfWidth}}文字（半角）、または{{fullWidth}}文字（全角）までです。"
+        },
+        "layout": {
+          "x": "グリッドレイアウトの列数は1以上で入力してください。",
+          "y": "グリッドレイアウトの行数は1以上で入力してください。"
+        },
+        "seatId": {
+          "required": "座席IDは入力必須です。",
+          "existing": "この座席IDは同じレイアウト内で既に使用されています。別の座席IDを入力してください。",
+          "maxLength": "座席IDは最大{{halfWidth}}文字（半角）、または{{fullWidth}}文字（全角）までです。"
+        },
+        "extension": {
+          "required": "内線番号は入力必須です。",
+          "existing": "この内線番号は既に使用されています。別の番号を入力してください。",
+          "maxLength": "内線番号は最大{{halfWidth}}文字（半角）までです。",
+          "allowedHalfWidth": "半角文字のみ使用できます。",
+          "specialCharacters": "内線番号には特殊文字を入力できません。"
+        }
+      },
+      "btnCancel": "キャンセル",
+      "btnAdd": "追加",
+      "btnUpdate": "更新"
+    },
+    "notification": {
+      "notNullSeat": "座席名またはIDを空にすることはできません。",
+      "createdSuccess": "レイアウトの追加が完了しました。",
+      "updatedSuccess": "レイアウトの更新が完了しました。",
+      "deleteSuccess": "レイアウトの削除が完了しました。",
+      "requiredField": "これらのフィールドを入力する必要があります。"
+    }
+  },
+  "presentSeatManagement": {
+    "location": "拠点",
+    "selectLocation": "拠点選択",
+    "floor": "フロア",
+    "prompt": "監視するレイアウトを選択してください。"
+  },
+  "errors": {
+    "title": "エラー",
+    "somethingWentWrong": "問題が発生しました",
+    "USER_GROUP_HAS_USERS": "このチームはユーザが存在するため、削除できません。",
+    "MAX_TOTAL_REQUEST_SUMMARY": "最大3回まで要約しました",
+    "SUMMARY_TEMPLATE_ALREADY_EXISTS": "このサマリーテンプレートはすでに使用されています",
+    "MAX_TOTAL_AI_CHECKLIST": "有効なチェックリストが最大件数（15件）に達しています。",
+    "CREATE_LAYOUT_ALREADY_EXIST": "このレイアウト名は同一拠点・フロア内で既に使用されています。<br>別のレイアウト名に変更してください。",
+    "UPDATE_LAYOUT_ALREADY_EXIST": "このレイアウト名は同一拠点・フロア内で既に使用されています。<br>別のレイアウト名に変更してください。",
+    "SEAT_EXTENSION_ALREADY_EXIST": "この内線番号は他のレイアウト内で既に使用されています。<br>別の内線番号を入力してください。",
+    "AI_GUIDANCE_ALREADY_EXIST": "このAIガイダンスセット名「{{name}}」は、チーム「{{groupName}}」で既に使用されています。別のAIガイダンスセット名を入力してください。",
+    "GROUP_ASSOCIATED_AI_GUIDANCE": "このチームはAIガイダンスセットに関連付けられているため、削除できません。",
+    "INTERNAL_SERVER_ERROR": "通話内容の発話数が3件未満又は40文字未満の場合、要約ができません。"
+  },
+  "aiGuidance": {
+    "title": "AIガイダンス",
+    "total": "AIガイダンス件数",
+    "aiGuidanceColumn": {
+      "name": "AIガイダンスセット",
+      "groupName": "チーム",
+      "tagQuantity": "カード数",
+      "createdAt": "作成日時",
+      "updatedAt": "更新日時",
+      "active": "有効",
+      "action": "操作",
+      "btnEdit": "編集",
+      "btnDuplicate": "複製",
+      "btnDelete": "削除"
+    },
+    "addNew": "ガイダンスセットを追加",
+    "searchPlaceholder": "AIガイダンスセット名で検索",
+    "modalActive": {
+      "activeSpecialPrompt": "チーム「{{groupName}}」には、AIガイダンスセット「{{guidanceActivatedName}}」が適用されています。<br>この操作を実行すると、「{{guidanceActivatedName}}」は無効化され、新たに「{{guidanceSelectedName}}」が有効となります。変更してもよろしいですか？",
+      "inactivePrompt": "チーム「{{groupName}}」のAIガイダンスセット「{{guidanceSelectedName}}」を無効化してもよろしいですか？",
+      "activePrompt": "チーム「{{groupName}}」にAIガイダンスセット「{{guidanceSelectedName}}」を有効化してもよろしいですか？",
+      "confirmInactive": "AIガイダンスセット無効化の確認",
+      "confirmActive": "AIガイダンスセット有効化の確認",
+      "changeAiGuidance": "AIガイダンスセットの有効化の確認",
+      "btnActive": "有効化",
+      "btnSubmit": "無効化"
+    },
+    "modalCloseCreateTag": {
+      "title": "カード作成のキャンセル確認",
+      "description": "AIガイダンスカードの作成をキャンセルしてもよろしいですか？<br>入力中のデータは永久に失われます。",
+      "btnSubmit": "確認",
+      "btnCancel": "キャンセル"
+    },
+    "modalDelete": {
+      "title": "AIガイダンスセット削除の確認",
+      "description": "AIガイダンスセット「<strong>{{name}}</strong>」を削除してもよろしいですか？<br>この操作は元に戻せません。",
+      "success": "AIガイダンスセットの削除が正常に完了しました。",
+      "btnCancel": "キャンセル",
+      "btnDelete": "削除"
+    },
+    "modalDuplicate": {
+      "title": "AIガイダンスセットをコピーする"
+    },
+    "modalAlarmUpdate": {
+      "title": "AIガイダンスセットの編集の確認",
+      "description": "このAIガイダンスセットは現在有効です。編集を行うと、無効な状態で保存されます。<br>本当に編集してもよろしいですか？",
+      "btnCancel": "キャンセル",
+      "btnSubmit": "確認"
+    },
+    "settingAiGuidance": {
+      "title": "AIガイダンスセットを追加",
+      "editTitle": "AIガイダンスセットを編集",
+      "name": {
+        "label": "AIガイダンスセット名",
+        "placeholder": "ガイダンスセット名を入力"
+      },
+      "team": {
+        "label": "チーム",
+        "placeholder": "チームを選択"
+      },
+      "guidanceTag": {
+        "title": "ガイダンスカード",
+        "addTag": "カードを追加",
+        "noTag": {
+          "label": "空",
+          "description": "カードがまだありません。"
+        },
+        "instruction": "ガイダンス"
+      },
+      "createTag": {
+        "title": "カードを追加",
+        "editTitle": "カードのみ編集",
+        "type": {
+          "label": "カードタイプ",
+          "placeholder": "カードタイプを選択"
+        },
+        "name": {
+          "label": "カード名",
+          "placeholder": "カード名を入力"
+        },
+        "signal": {
+          "label": "シグナルタイプ",
+          "placeholder": "シグナルタイプを選択",
+          "keyword": "キーワード",
+          "emotion": "感情",
+          "type": {
+            "positiveSignal": "良いサイン",
+            "violation": "違反",
+            "notice": "注意"
+          }
+        },
+        "role": {
+          "customer": "顧客",
+          "agent": "オペレーター"
+        },
+        "emotionCondition": {
+          "condition": "条件",
+          "emotionScore": "エモーションスコア",
+          "sentimentScore": "センチメントスコア"
+        },
+        "keyword": {
+          "label": "{{role}}の発言キーワード一覧",
+          "description": "以下のいずれかのキーワードが{{role}}によって発話された場合、AIガイダンスが表示されます。",
+          "placeholder": "キーワードを追加"
+        },
+        "emotion": {
+          "label": "感情",
+          "positive": "ポジティブ",
+          "negative": "ネガティブ",
+          "condition": "条件",
+          "emotionScore": "エモーションスコア（EMO）",
+          "sentimentScore": "センチメントスコア（SEN）"
+        },
+        "description": {
+          "label": "ガイダンス内容　　最大150文字まで入力できます。",
+          "placeholder": "ここにガイダンス内容を入力してください"
+        }
+      },
+      "deleteTag": {
+        "title": "AIガイダンスカード削除の確認",
+        "description": "AIガイダンスカード「{{name}}」を削除してもよろしいですか？<br>この操作は元に戻せません。"
+      },
+      "errorMessage": {
+        "error": "カードを作成できません。",
+        "name": {
+          "required": "AIガイダンスセット名は入力必須です。"
+        },
+        "group": {
+          "required": "チームは入力必須です。"
+        },
+        "tag": {
+          "name": "カード名は入力必須です。",
+          "type": "カードタイプは入力必須です。",
+          "signal": "シグナルタイプは入力必須です。",
+          "channel": "発話チャネルは入力必須です。",
+          "keyword": {
+            "required": "キーワードを1つ以上入力してください。",
+            "existing": "キーワード「{{newKeyword}}」は、このAIガイダンスセットの「{{roleText}}」発話チャネルに既に登録されています。"
+          },
+          "description": {
+            "required": "ガイダンス内容は入力必須です。",
+            "maxLength": "ガイダンス内容は{{keyLength}}文字以内で入力してください。"
+          },
+          "goodSignal": "良いサインカードは、「顧客」の発話チャネルにおけるポジティブな感情シグナルにしか使用できません。",
+          "negative": "{{typeText}}カードは、ネガティブな感情シグナルにしか使用できません。",
+          "sentimentScore": "センチメントスコアは入力必須です。",
+          "notNull": "{{path}}は入力必須です。",
+          "emotion": {
+            "required": "感情の種類を選択する必要があります",
+            "existing": "感情「{{emotionText}}」のカードは、このAIガイダンスセットの「{{roleText}}」発話チャネルに既に登録されています。",
+            "limited": "0 より大きく 1 以下の数値を入力してください。"
+          }
+        }
+      },
+      "btnAdd": "追加",
+      "btnUpdate": "更新",
+      "btnCancel": "キャンセル"
+    },
+    "notification": {
+      "maxCreateTag": "追加可能なカード数（10件）を超えています。",
+      "createSuccess": "AIガイダンスセットの追加が完了しました。",
+      "createTagSuccess": "AIガイダンスカードの追加が完了しました。",
+      "updateSuccess": "AIガイダンスセットの更新が完了しました。",
+      "activeSuccess": "AIガイダンスセットの有効化が完了しました。",
+      "inactiveSuccess": "AIガイダンスセットの無効化が完了しました。"
+    }
+  },
+  "aiChecklist": {
+    "title": "AIチェックリスト",
+    "table": {
+      "columnHeader": {
+        "name": "AIチェックリスト名",
+        "createdAt": "作成日時",
+        "updatedAt": "更新日時",
+        "active": "有効",
+        "action": "操作"
+      },
+      "total": "AIチェックリスト件数",
+      "inbound": "着信",
+      "outbound": "発信",
+      "addNew": "新しいAIチェックリストを追加",
+      "searchPlaceholder": "検索"
+    },
+    "type": {
+      "static": "静的",
+      "dynamic": "動的"
+    },
+    "addNew": "チェックリストを追加",
+    "createModal": {
+      "title": "AIチェックリストを追加",
+      "form": {
+        "name": "AIチェックリスト名",
+        "nameInputPlaceholder": "チェックリスト名を入力",
+        "type": "種類を選択",
+        "direction": "通話方向",
+        "method": "検索条件",
+        "descriptionMethodOR": "設定されたキーワードのいずれかが発話されると、条件が満たされます。",
+        "descriptionMethodAND": "すべてのキーワードが発話されると、条件が満たされます。",
+        "keywords": "キーワード",
+        "keywordInputPlaceholder": "キーワードを入力"
+      },
+      "enter": "追加",
+      "messageSuccess": "AIチェックリストの追加が完了しました。"
+    },
+    "editModal": {
+      "title": "AIチェックリスト - 編集",
+      "messageSuccess": "AIチェックリストの編集に成功しました"
+    },
+    "deleteModal": {
+      "title": "AIチェックリスト削除の確認",
+      "confirm": "AIチェックリスト「{{name}}」を削除してもよろしいですか？<br>この操作は元に戻せません。",
+      "success": "AIチェックリストの削除が完了しました。",
+      "btnCancel": "キャンセル",
+      "btnDelete": "削除"
+    },
+    "activeModal": {
+      "titleInactive": "AIチェックリスト無効化の確認",
+      "titleActive": "AIチェックリスト有効化の確認",
+      "offActive": "無効化",
+      "onActive": "有効化",
+      "messageConfirmActivate": "AIチェックリスト「{{name}}」を有効化してもよろしいですか？",
+      "messageConfirmInactivate": "AIチェックリスト「{{name}}」を無効化してもよろしいですか？",
+      "messageSuccessActivate": "指定したAIチェックリストが有効になりました。",
+      "messageSuccessInactivate": "指定したAIチェックリストが無効になりました。",
+      "messageEnableMax": "有効なチェックリストが最大件数（15件）に達しています。"
+    },
+    "errorMessage": {
+      "required": "AIチェックリスト名は入力必須です。",
+      "keyword": {
+        "required": "キーワードを1つ以上入力してください。",
+        "duplicate": "重複したキーワードは追加できません。"
+      }
+    }
+  },
+  "silentMonitoring": {
+    "title": "サイレントモニタリング",
+    "tab": {
+      "summary": "サマリー",
+      "info": "通話情報",
+      "conversation": "文字起こし",
+      "genAI": "GenAIに質問"
+    },
+    "infoAgent": {
+      "duration": "通話時間",
+      "emotionCustomer": "顧客感情"
+    },
+    "warningLabel": {
+      "title": "アラートタグ "
+    },
+    "infoCall": {
+      "agentId": "オペレーターID",
+      "callId": "コールID",
+      "startTime": "開始時刻",
+      "holdingDuration": "現在の保留時間",
+      "holdCount": "保留回数",
+      "holdDuration": "合計時間",
+      "holdCountUnit": "回",
+      "holdDurationUnit": "秒"
+    },
+    "aiGuidance": {
+      "title": "AIガイダンス",
+      "all": "全て"
+    },
+    "aiKnowledge": {
+      "title": "AIナレッジアシスト",
+      "systemDetectLabel": "システムがトピックを検出しました。"
+    },
+    "endCall": {
+      "title": "通話を終了",
+      "backToAgentManagement": "オペレーターモニタリング"
+    }
+  },
+  "alertList": {
+    "description": {
+      "keyword-highlight": {
+        "customer": "キーワード – お客様の発話",
+        "agent": "キーワード – オペレーターの発話"
+      },
+      "emotion-negative-customer": "お客さまのネガティブ発言を検知しました",
+      "max-hold-duration": "1回の保留が長すぎます",
+      "max-hold-duration-call": "1通話中の保留が長すぎます",
+      "max-hold-count-call": "保留回数が多すぎます",
+      "max-duration-call": "通話時間が長すぎます",
+      "raise-hand": "CMが挙手しています",
+      "live-chat": "チャットが届いています",
+      "max-idle-time": "待機時間が長くなっています"
+    }
+  },
+  "alertToastMessage": {
+    "title": "{{fullName}} に関する通知です",
+    "titleChat": "新しいメッセージがあります",
+    "newCall": "新しい通話があります",
+    "viewCallDetail": "通話の詳細を見る",
+    "warningLabel": {
+      "warning": "警告",
+      "caution": "注意",
+      "action-required": "対応要"
+    },
+    "description": {
+      "keyword-highlight": "NGキーワードを検知しました",
+      "emotion-negative-customer": "お客さまのネガティブ発言を検知しました",
+      "max-hold-duration": "1回の保留が長すぎます",
+      "max-hold-duration-call": "1通話中の保留が長すぎます",
+      "max-hold-count-call": "保留回数が多すぎます",
+      "max-duration-call": "通話時間が長すぎます",
+      "raise-hand": "CMが挙手しています",
+      "live-chat": "チャットが届いています",
+      "max-idle-time": "待機時間が長くなっています"
+    }
+  },
+  "settingHeader": {
+    "title": "設定",
+    "description": "システムの設定を管理します",
+    "alertPopupToggle": {
+      "label": "アラートポップアップ",
+      "description": "アラートポップアップの表示/非表示を切り替えます"
+    }
+  }
+}

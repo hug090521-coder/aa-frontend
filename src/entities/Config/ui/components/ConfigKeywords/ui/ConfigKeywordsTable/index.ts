@@ -1,0 +1,1 @@
+export { ConfigKeywordsTable } from "./ConfigKeywordsTable";
